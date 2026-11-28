@@ -4,10 +4,11 @@
 
 | Что | Где |
 |-----|-----|
-| Embedding, triplet smoke | [handbook_gl43_практика.ipynb](./handbook_gl43_практика.ipynb) · [handbook_gl43_практика_решения.ipynb](./handbook_gl43_практика_решения.ipynb) |
+| Triplet + digits (код handbook) | [handbook_gl43_практика.ipynb](./handbook_gl43_практика.ipynb) |
+| **Мини-проект handbook** (digits) | [handbook_gl43_digits_metric_решения.ipynb](./handbook_gl43_digits_metric_решения.ipynb) |
 
 **В ноутбуке:** **Зачем этот фрагмент** + ссылка на конспект → **Что проверить** → код.
 
-**На сайте (домашка):** полный triplet на `load_digits`, PCA/t-SNE кластеры; hard negative mining; contrastive vs сырые пиксели.
+**Мини-проект на сайте:** triplet, PCA/t-SNE, contrastive, raw pixels, hard negatives — в [handbook_gl43_digits_metric_решения.ipynb](./handbook_gl43_digits_metric_решения.ipynb). Нужен `scikit-learn`.
 
 **Recsys / NLP:** эмбеддинги user/item, sentence-transformers — см. теорию §5.

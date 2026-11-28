@@ -2,6 +2,7 @@
 # Установка: см. README → scripts/setup-global.ps1
 
 numpy
+scikit-learn
 matplotlib
 pandas
 pillow
