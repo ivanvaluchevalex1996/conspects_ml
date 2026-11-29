@@ -13,7 +13,7 @@
 | § | Ментор | Якорь в этом файле |
 |:---:|:---|:---|
 | 36.1 | Adam, AdamW, SGD+Momentum | [§2.2–2.5](#22-sgd--базовый-шаг) |
-| 36.2 | инициализация Xavier / He | [§1](#1-инициализация-весов-спрашивают-на-собесах) · практика [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.5) |
+| 36.2 | инициализация Xavier / He | [§1](#1-инициализация-весов-спрашивают-на-собесах) · [§1.1 нули/симметрия](#11-почему-нельзя-все-веса-0-или-одной-константе) · [§1.2 He/Xavier](#12-какие-случайные-числа) · практика [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.5) |
 | 36.3 | BatchNorm | [§1.4](#14-batch-normalization-batchnorm--нормализация-внутри-сети) · [d.4.36.1](./d.4.36.1%20Пример%20—%20зачем%20BatchNorm.md) · [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.3) |
 | 36.4 | LR schedule, warmup, residual | [§2.6](#26-learning-rate-как-выбрать-и-как-менять) (warmup, cosine, residual); Дубинин [11](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) · [12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); residual — [Deep-ML #113](https://www.deep-ml.com/problems/113) · [13_deep_ml…](../../../../python_base/13_deep_ml_deep_learning.py) |
 | 36.5 | наглядно: инициализация | [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.5) |
