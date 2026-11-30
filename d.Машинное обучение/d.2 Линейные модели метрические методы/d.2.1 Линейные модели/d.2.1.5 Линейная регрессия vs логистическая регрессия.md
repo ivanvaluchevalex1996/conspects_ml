@@ -1,5 +1,7 @@
 Главная путаница — в слове **«регрессия»**. Разберём по шагам, на знакомых примерах: квартиры, студент, домашка с цифрами.
 
+**🟣 Видео:** [What is logistic regression?](https://www.youtube.com/watch?v=s9GGAjS7MUw) · [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)
+
 ---
 
 ## 1. Что общего у обеих моделей

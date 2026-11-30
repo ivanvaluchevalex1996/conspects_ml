@@ -4,6 +4,8 @@
 
 **Теория:** этот файл (§0–§7, §12–§13); гл.34–35 — в соседних папках · **практика:** [practice/](./practice/README.md)
 
+**🟣 Видео ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [MLP и активации (ReLU, GELU)](https://www.youtube.com/watch?v=bVFcZ9uP0og) · [теорема универсальной аппроксимации](https://www.youtube.com/watch?v=uqddSpZft5o)
+
 | § | Ментор | Якорь в конспекте |
 |:---:|:---|:---|
 | 33.1 | нейрон \(z=w^\top x+b\), \(\phi\) | [§5](#5-шаг-1-один-нейрон--то-что-ты-уже-знаешь) |

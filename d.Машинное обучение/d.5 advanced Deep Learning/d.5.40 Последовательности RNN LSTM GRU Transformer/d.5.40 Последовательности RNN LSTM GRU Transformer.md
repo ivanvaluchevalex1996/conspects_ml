@@ -4,7 +4,7 @@
 
 **🔵 ML Handbook (ментор):** [sequences.html · гл. 40](https://mlhandbook-production.up.railway.app/parts/deep-learning/sequences.html) · [README.md](./README.md) · [карта d.5](../d.5%20advanced%20Deep%20Learning.md)
 
-**🟣 Лекции (YouTube, не ментор):** [1–5](https://www.youtube.com/playlist?list=PL0Ks75aof3ThuLLtLIVl_KPUDDQlTDyJI) → §0–§6; [6](https://www.youtube.com/watch?v=Fki-Xe3CGg8) attention · [7](https://www.youtube.com/watch?v=TBEwpgyoo20)+[8](https://www.youtube.com/watch?v=tsee8mosj5U) трансформер (enc/dec) → [§7](#7-transformer-внимание-вместо-рекуррентности-handbook-406).
+**🟣 Лекции (YouTube, не ментор):** [1–5](https://www.youtube.com/playlist?list=PL0Ks75aof3ThuLLtLIVl_KPUDDQlTDyJI) → §0–§6; [6](https://www.youtube.com/watch?v=Fki-Xe3CGg8) attention · [7](https://www.youtube.com/watch?v=TBEwpgyoo20)+[8](https://www.youtube.com/watch?v=tsee8mosj5U) трансформер (enc/dec) → [§7](#7-transformer-внимание-вместо-рекуррентности-handbook-406). **Доп. визуализация ([«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [attention в LLM](https://www.youtube.com/watch?v=qMAHKHBU4WI) · [Transformer / как работают LLM](https://www.youtube.com/watch?v=ueh2Ih0uKnI)
 
 **Метки:** 🔵 **ментор (handbook)** · 🟣 **лекции YouTube** (курс по RNN/transformer, не сайт) · **Разбор (конспект)** — пояснения без цвета · в конце §0–§7 — **«На собес · кратко»**; сводка RNN/GRU/LSTM — [§5.1](#51-сводка-rnn-vs-gru-vs-lstm-как-в-конце-404-на-сайте). Тайм-коды: [мастер-указатель](#мастер-указатель-тайм-кодов-детальные-интервалы--в-таблице-у-каждого-ролика-в-§) + таблицы у роликов. Сводный чек-лист — [§10](#10-перед-собесом-mle--ml-инженер); формулы — [§11](#11-шпаргалка-собес).
 
@@ -770,7 +770,7 @@ flowchart TB
 
 ## 7. Transformer: внимание вместо рекуррентности *(handbook 40.6)*
 
-> **В этом §:** self-attention, multi-head, позиции, encoder/decoder. **Видео:** [ролик 7](#лекция-youtube--ролик-7) encoder · [ролик 8](#лекция-youtube--ролик-8) decoder (после краткого введения ниже). **Визуализация (посмотреть):** [bbycroft.net/llm](https://bbycroft.net/llm). **Собес:** [ниже](#на-собес--кратко-§7).
+> **В этом §:** self-attention, multi-head, позиции, encoder/decoder. **Видео:** [ролик 7](#лекция-youtube--ролик-7) encoder · [ролик 8](#лекция-youtube--ролик-8) decoder (после краткого введения ниже) · краткая визуализация: [attention](https://www.youtube.com/watch?v=qMAHKHBU4WI) · [transformer](https://www.youtube.com/watch?v=ueh2Ih0uKnI). **Визуализация (посмотреть):** [bbycroft.net/llm](https://bbycroft.net/llm). **Собес:** [ниже](#на-собес--кратко-§7).
 
 Статья 2017 «Attention is all you need»: **убрали рекуррентность**, оставили механизм внимания. Каждый токен может напрямую связаться с любым другим за **один** проход (параллельно на GPU).
 

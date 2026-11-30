@@ -1,6 +1,6 @@
 # d.4.36 · ML Handbook гл. 36 — Оптимизация и обучение в DL
 
-**Лекция DLS (YouTube):** [градиентная оптимизация](https://www.youtube.com/watch?v=6CvpMOO-DB4) · слайды: [Оптимизация_и_регуляризация_в_Deep_Learning.pdf](../../Оптимизация_и_регуляризация_в_Deep_Learning.pdf) · отдельное видео «регуляризация» → [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md)
+**Лекция DLS (YouTube):** [градиентная оптимизация](https://www.youtube.com/watch?v=6CvpMOO-DB4) · слайды: [Оптимизация_и_регуляризация_в_Deep_Learning.pdf](../../Оптимизация_и_регуляризация_в_Deep_Learning.pdf) · отдельное видео «регуляризация» → [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) · **доп. визуализация GD:** [Gradient descent](https://www.youtube.com/watch?v=j6Kho_zaYgM) ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)) · база — [d.0](../../d.0%20Градиент%20и%20правило%20цепочки.md)
 
 Сайт: [dl-optimization.html](https://mlhandbook-production.up.railway.app/parts/deep-learning/dl-optimization.html) · [README.md](./README.md)
 

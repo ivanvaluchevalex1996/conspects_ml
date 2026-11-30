@@ -1732,6 +1732,8 @@ Misclassification — **самый простой** вариант, но не е
 
 ## **§9. Классификация: энтропия**
 
+**🟣 Видео:** [What is information?](https://www.youtube.com/watch?v=h94ZeP3wcqQ) · [Information entropy](https://www.youtube.com/watch?v=MrsEyYK2e7U) — плейлист [«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP) · cross-entropy — [d.1.2](../d.1%20Введение%20в%20мл/d.1.2%20Loss%20и%20эмпирический%20риск.md)
+
 ### **Что это**
 
 > **Энтропия — тоже impurity.** Это такая же мера неоднородности узла, как доля ошибок из §5 и §8. Отличие в том, **что именно** она меряет: не «на скольких объектах ошибёмся», а **сколько неопределённости** в узле.

@@ -8,6 +8,8 @@
 
 **Практика PyTorch:** те же loss в коде — [pytorch/08](../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb) (MSE, CE, BCE); мультикласс CE руками в NumPy — [homework…/формулы-конспект-код.md](../../../homework_linear_models_and_knn/формулы-конспект-код.md). Головы под задачу — [d.4.1](../d.4%20Deep%20Learning/d.4.33%20Нейрон%20и%20полносвязная%20сеть/d.4.33%20Нейрон%20и%20полносвязная%20сеть.md) §10.
 
+**🟣 Видео:** [cross-entropy](https://www.youtube.com/watch?v=_B5_IirhQIo) · Log loss в [§2](#2-частые-loss) · плейлист [«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)
+
 ## 1. Три понятия
 
 | Понятие | На скольких объектах | Роль |

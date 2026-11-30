@@ -8,6 +8,8 @@
 
 **Практика PyTorch:** активации и loss — [pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb); `Sequential` — [pytorch/09](../../../../pytorch/pytorch%20дубинин/09/09_классы_нейросетей.ipynb), [pytorch/10](../../../../pytorch/pytorch%20дубинин/10/10_создание_нейросетей.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
 
+**🟣 Видео ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [MLP, ReLU, GELU](https://www.youtube.com/watch?v=bVFcZ9uP0og) · [softmax и temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o) → [§9.3](#93-softmax--активация-выходного-слоя-много-классов) · [cross-entropy](https://www.youtube.com/watch?v=_B5_IirhQIo) → [§10.2](#102-много-классов)
+
 | § | Ментор | Якорь здесь |
 |:---:|:---|:---|
 | 34.1 | sigmoid/tanh, vanishing | [§9.2](#92-sigmoid--активация-выходного-слоя-бинарная-задача) (tanh — под §9.2), [§9.2.1](#921-затухающий-градиент--почему-relu-в-скрытых-а-не-sigmoid) |
@@ -463,6 +465,8 @@ Deep-ML в коде: [13_deep_ml_deep_learning.py](../../../../python_base/13_de
 
 ### 9.3. Softmax — активация **выходного** слоя (много классов)
 
+#### 🟣 **▸ Видео** · [The Softmax Function and Model Temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o)
+
 Здесь снова **пример Б «цифры»** (см. §7.Б). Квартира/цена сюда не относится.
 
 Как и с sigmoid: **ReLU остаётся на скрытых**, softmax — только на **выходе** (на всём векторе логитов сразу). Не «выключили ReLU и включили softmax по всей сети».
@@ -632,6 +636,8 @@ $$
 — штраф большой.
 
 ### 10.2. Много классов
+
+#### 🟣 **▸ Видео** · [Cross entropy](https://www.youtube.com/watch?v=_B5_IirhQIo)
 
 $$
 \Large \hat{y}=\text{softmax}(f(x))

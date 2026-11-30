@@ -1,5 +1,7 @@
 *(Конспект: линейная регрессия двумя способами — нормальное уравнение и градиентный спуск. Стиль: подробный, с формулами, примером матрицы и кодом — как в остальных конспектах. Связка к задачам DeepML: `linear_regression_normal_equation` и `linear_regression_gradient_descent`.)*
 
+**🟣 Видео:** [градиентный спуск](https://www.youtube.com/watch?v=j6Kho_zaYgM) (плейлист [«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)) · теория шага — [d.0](../d.0%20Градиент%20и%20правило%20цепочки.md)
+
 ---
 
 ## 0. План параграфа

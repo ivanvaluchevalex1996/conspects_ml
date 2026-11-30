@@ -6,6 +6,8 @@
 
 **База:** [d.0](../../d.0%20Градиент%20и%20правило%20цепочки.md) · **разбор руками:** [e.1 micrograd](../../../e.Карпати%20—%20разбираем%20micrograd/e.1%20Карпати%20—%20разбираем%20micrograd.md)
 
+**🟣 Видео:** [Backpropagation explained](https://www.youtube.com/watch?v=R28E0AEy6hc) · [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)
+
 **Практика:** [practice/](./practice/README.md)
 
 **Практика PyTorch:** autograd — [pytorch/03](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb); цикл `zero_grad` / `backward` / `step` — [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); save/load — [pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb); val и early stop — [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).

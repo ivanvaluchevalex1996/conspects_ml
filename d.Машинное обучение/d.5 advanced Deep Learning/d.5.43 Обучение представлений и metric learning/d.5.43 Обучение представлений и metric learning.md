@@ -42,6 +42,8 @@
 
 #### 🟣 **▸ Лекция (YouTube)** · [Metric Learning — обучение с triplet loss (биометрия)](https://www.youtube.com/watch?v=bvorduzJ9E0) · Дмитрий Колесников ([@Koldim2001](https://www.youtube.com/@Koldim2001))
 
+#### 🟣 **▸ Видео (короче)** · [What are embeddings?](https://www.youtube.com/watch?v=AoclBY_SwC8) — плейлист [«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP) · развёрнутый флоу — [d.5.43.1](./d.5.43.1%20эмбеддинги%20—%20интуиция%20и%20флоу.md)
+
 На **лицах / картинках**, но логика та же, что в конспекте: учим **пространство**, где близко = один человек / один класс. В проде тот же шаблон «вектор → похожесть» — [§5](#5-nlp-vs-recsys-как-стыкуется) (текст, рекомендации).
 
 | Тема в конспекте | Смысл лекции |

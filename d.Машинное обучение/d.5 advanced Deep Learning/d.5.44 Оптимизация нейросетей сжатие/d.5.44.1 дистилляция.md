@@ -3,6 +3,7 @@
 **Назначение:** единственное место в главе 44, где разобрана **дистилляция** — сначала словами, потом те же формулы, что в handbook, с **примерами на цифрах**.  
 **Остальная глава (quant, prune, deploy):** [d.5.44 … .md](./d.5.44%20Оптимизация%20нейросетей%20—%20дистилляция%20квантование%20прунинг.md) · §4 там — **только ссылка сюда**.  
 **Лекция:** [Семинар 14](https://www.youtube.com/watch?v=veYYkjC3Yvc) (первая половина).  
+**🟣 Доп. ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [KL-divergence](https://www.youtube.com/watch?v=NquVq-mtAwQ) → KL в loss · [softmax и temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o) → **T** в [§B.1](#b1-размягчённый-softmax-температура-t)  
 **Практика:** [handbook_gl44_практика.ipynb](./practice/handbook_gl44_практика.ipynb).
 
 > **Формулы:** как в **d.5.44** — display-блоки `$$` с `\Large`. В тексте символы без долларов: z, T, α, logits.

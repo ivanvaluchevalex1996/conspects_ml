@@ -1,6 +1,6 @@
 <!-- nav:если-спешишь -->
 
-**Видео (YouTube):** [многоклассовая логистическая регрессия / softmax](https://www.youtube.com/watch?v=Sm04Fub2f6o) — разбор ниже в § «Многоклассовая логистическая регрессия».
+**🟣 Видео (YouTube, [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [MLE](https://www.youtube.com/watch?v=SIcJxFgHT9c) · [логистическая регрессия](https://www.youtube.com/watch?v=s9GGAjS7MUw) — бинарная · [cross-entropy](https://www.youtube.com/watch?v=_B5_IirhQIo) · [softmax и temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o) — § «Многоклассовая логистическая регрессия»
 
 > **Если спешишь.** Линейная модель: ŷ = Xw (+bias). Регрессия — обычно MSE + МНК или SGD; классификация — логиты → sigmoid/softmax + CE. Регуляризация (L2/L1) держит веса. Категории → one-hot (и аккуратно с дамми-ловушкой). Масштаб и разреженность важны на больших признаках. Подфайлы `d.2.1.1`…`d.2.1.14` и флоу дз — в [d.2.4](../d.2.4%20Главное%20из%20дз%20по%20KNN%20и%20лин%20классификатору.md#шаг-5-l2-регуляризация). Чеклист — [внизу](#%D1%87%D0%B5%D0%BA%D0%BB%D0%B8%D1%81%D1%82-%D1%82%D1%8B-%D1%83%D1%81%D0%B2%D0%BE%D0%B8%D0%BB-%D0%BA%D0%BE%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82-%D0%B5%D1%81%D0%BB%D0%B8-%D0%BC%D0%BE%D0%B6%D0%B5%D1%88%D1%8C-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D0%B8%D1%82%D1%8C).
 
