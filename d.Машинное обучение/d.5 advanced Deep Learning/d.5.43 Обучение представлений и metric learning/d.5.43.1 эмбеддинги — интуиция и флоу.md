@@ -1,7 +1,7 @@
 # d.5.43.1 · Эмбеддинги — интуиция и флоу (recsys / NLP)
 
 **Назначение:** разжёванная база по эмбеддингам и два пошаговых сценария «от логов/базы до выдачи».  
-**Конспект по handbook:** [d.5.43 Обучение представлений и metric learning.md](./d.5.43%20Обучение%20представлений%20и%20metric%20learning.md) (формулы metric learning, ArcFace, triplet).  
+**Конспект по handbook:** [d.5.43 Обучение представлений и metric learning.md](./d.5.43%20Обучение%20представлений%20и%20metric%20learning.md) (формулы metric learning, triplet, retrieval).  
 **Практика:** [handbook_gl43_практика](./practice/handbook_gl43_практика.ipynb) — triplet + digits (handbook).
 
 **🟣 Видео:** [What are embeddings?](https://www.youtube.com/watch?v=AoclBY_SwC8) · [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)
