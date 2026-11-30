@@ -1,6 +1,6 @@
 # d.4.37 · ML Handbook гл. 37 — Регуляризация в Deep Learning
 
-**Лекция DLS (YouTube):** [регуляризация](https://www.youtube.com/watch?v=x72-oUjv1ew) · слайды: [Оптимизация_и_регуляризация_в_Deep_Learning.pdf](../../Оптимизация_и_регуляризация_в_Deep_Learning.pdf) · видео «градиентная оптимизация» → [d.4.36](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md)
+**Лекция DLS (YouTube):** [регуляризация](https://www.youtube.com/watch?v=x72-oUjv1ew) · видео «градиентная оптимизация» → [d.4.36](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md)
 
 Сайт: [dl-regularization.html](https://mlhandbook-production.up.railway.app/parts/deep-learning/dl-regularization.html) · [README.md](./README.md)
 
