@@ -1,0 +1,102 @@
+# Pipeline — prep и model (`fit`)
+
+**Урок 4** · [§1 fit на train](Урок 4. EDA. Препроцессинг.md#sec-1) · [урок 5 · лики](../Урок%205.%20Валидация/Лики,%20fit%20и%20k-fold.md) · [d.3.2 §7.5](../../../d.3%20Classic%20ML/d.3.2%20Кросс-валидация/d.3.2%20Кросс-валидация.md)
+
+**Назад:** [Урок 4](Урок 4. EDA. Препроцессинг.md) · [Пропуски (NaN)](Пропуски (NaN).md) · [урок 1](../Урок%201.%20Интро.%20Пайплайн.md)
+
+<a id="шпаргалка"></a>
+
+## Шпаргалка
+
+**Смысл:** `fit` = **запомнить** · `transform` = **применить** (prep — на **train и val**).
+
+**`prep.fit` vs `prep.transform`:** в `prep` сидят **imputer** и **scaler**. На **`prep.fit(X_train)`** sklearn **по очереди** считает по train (медиана, μ/σ) и **кладёт числа внутрь** этих объектов — **как заполнять и в каком масштабе**, но **ячейки в `X_train` снаружи ещё не меняются**. На **`prep.transform(X)`** уже **подставляются** NaN и масштаб → **новая** готовая таблица (`X_tr` / `X_va`).
+
+**Почему `prep.fit` только train:** если в `fit` попадёт **val**, его значения войдут в медиану/μ/σ → на проверке фичи уже **«знают» val** (механика **B**, [лик](../Урок%205.%20Валидация/Лики,%20fit%20и%20k-fold.md)); метрика **завышена**, хотя **`model.fit` на val** ты и не делала. Честно: `fit(train)` → `transform(val)`.
+
+| Имя | Что запоминает / делает |
+| --- | --- |
+| `prep` | imputer + scaler (вложенный `Pipeline`), не модель |
+| `prep.fit(X_train)` | правила для **X** (медиана, μ/σ) — **без `y`**, **без val в аргументе** |
+| `prep.transform` | готовая таблица |
+| `model.fit(X_tr, y_train)` | веса для **y** |
+| `pipe` | `prep` + `model`; `pipe.fit` = оба `fit` на train внутри |
+
+**Train → val**
+
+```python
+prep.fit(X_train)
+X_tr = prep.transform(X_train)
+X_va = prep.transform(X_val)
+model.fit(X_tr, y_train)
+y_pred = model.predict(X_va)
+```
+
+То же: `pipe.fit(X_train, y_train)` · `pipe.predict(X_val)`.
+
+**Val в `fit` нет** — не флаг в sklearn, а **ты** в `fit` передаёшь только train. Лик: `fit` на train+val · [урок 5](../Урок%205.%20Валидация/Лики,%20fit%20и%20k-fold.md).
+
+**k-fold:** на каждом фолде снова `prep.fit(только train фолда)` · `cross_val_score(pipe, …)` или [ч.3](../Урок%205.%20Валидация/Лики,%20fit%20и%20k-fold.md#part-kfold). **Плохо:** `prep.fit(X_all)` до CV.
+
+**Перед ноутбуком:** в `fit` только train? статистики **без** val?
+
+**Аналогия:** train — пишешь **шпаргалку** (prep) и **учишься** (model); val — только **transform** + predict, без переписывания шпаргалки.
+
+---
+
+<a id="prep-fit-razhevka"></a>
+
+## Что делает `prep.fit(X_train)`
+
+См. абзац **над таблицей** в [шпаргалке](#шпаргалка). **Пример:** train `20, 30, NaN, 40` → после `fit`: «пустое → **35**»; после `transform` — NaN стали **35** (на train и val, без нового `fit` на val).
+
+| | `prep.fit` | `model.fit` |
+| --- | --- | --- |
+| Вход | `X_train` | `X_tr` + `y_train` |
+| Запоминает | правила фич | предсказание **y** |
+
+```
+X_train ──► prep.fit ──► transform ──► model.fit
+                         transform(val) ──► predict
+```
+
+---
+
+## Пример кода: собрать `pipe`
+
+```python
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import Pipeline
+
+prep = Pipeline([
+    ("imputer", SimpleImputer(strategy="median")),
+    ("scaler", StandardScaler()),
+])
+model = LogisticRegression(max_iter=1000)
+pipe = Pipeline([("prep", prep), ("model", model)])
+```
+
+`prep` — имя переменной, не отдельный класс sklearn.
+
+---
+
+## Внутри `pipe.fit` / `pipe.predict` (один проход)
+
+**`pipe.fit(X_train, y_train)`:** imputer.fit → transform(train) → scaler.fit → transform → **model.fit**.
+
+**`pipe.predict(X_val)`:** только **transform** imputer/scaler на val → **predict**. Новых `fit` на val **нет**.
+
+---
+
+## Путаницы
+
+| Миф | Факт |
+| --- | --- |
+| `transform` только val | **train и val**; без `fit` на val |
+| `prep.fit` = model | prep = **X**, model = **y** |
+| только `model.fit` в туториалах | в `pipe.fit` уже есть **prep.fit** |
+| CatBoost без prep в коде | своя обработка; sklearn — явный `Pipeline` |
+
+Правило [§1](Урок 4. EDA. Препроцессинг.md#sec-1): всё, что учится на данных — `fit` train; val — `transform`.
