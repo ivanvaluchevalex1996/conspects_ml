@@ -2,6 +2,8 @@
 
 **🟣 Видео:** [What is logistic regression?](https://www.youtube.com/watch?v=s9GGAjS7MUw) · [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)
 
+**Practical ML:** [урок 2](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%202.%20Задача%20и%20таргет.%20Метрики%20и%20функции%20потерь.md) — бинарная постановка / BCE
+
 ---
 
 ## 1. Что общего у обеих моделей
