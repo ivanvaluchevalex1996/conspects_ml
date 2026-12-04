@@ -7,7 +7,7 @@
 | §37.2, §37.7, MLP, NumPy ↔ torch | [handbook_gl37_практика.ipynb](./handbook_gl37_практика.ipynb) · эталон [handbook_gl37_практика_решения.ipynb](./handbook_gl37_практика_решения.ipynb) |
 | Домашка Deep-ML (easy / medium — [таблица](./deep_ml/README.md)) | [deep_ml/](./deep_ml/) |
 
-§37.1, §37.3–37.6, §37.8 — **прочитать** на сайте / в [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md); early stop в курсе [pytorch/14](../../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb).
+§37.1, §37.3–37.6, §37.8 — **прочитать** на сайте / в [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md); early stop по **val** (не train) — [pytorch/14](../../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb), теория §2.4.
 
 **Порядок ментора:** Dropout NumPy [#151](https://www.deep-ml.com/problems/151) → BatchNorm NumPy → torch [#901](https://www.deep-ml.com/problems/901), [#1230](https://www.deep-ml.com/problems/1230), [#1231](https://www.deep-ml.com/problems/1231) → сверка → MLP lab → `pytorch/15`–`16`.
 

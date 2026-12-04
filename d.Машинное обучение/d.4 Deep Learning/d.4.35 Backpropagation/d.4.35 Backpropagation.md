@@ -10,7 +10,7 @@
 
 **Практика:** [practice/](./practice/README.md)
 
-**Практика PyTorch:** autograd — [pytorch/03](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb); цикл `zero_grad` / `backward` / `step` — [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); save/load — [pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb); val и early stop — [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
+**Практика PyTorch:** autograd — [pytorch/03](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb); цикл `zero_grad` / `backward` / `step` — [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); save/load — [pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb); val и early stop (по **val**, не train) — [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
 
 | § | Ментор | Якорь здесь |
 |:---:|:---|:---|
@@ -250,6 +250,6 @@ if best_val - val_loss > threshold:
 1. Папки классов собирать через **`sorted`**, иначе `class_to_idx` может плавать → после load accuracy ≈ 1/число_классов (на 10 классах ~10%), хотя веса нормальные.
 2. В checkpoint рядом с весами сохранять **`class_to_idx`** — какая метка что значит; пригодится при load на другом ПК / в проде.
 
-Практика: [13/](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb), [14/](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb) блок 4; проект — `ImageDataset` уже с `sorted`. EarlyStopping — [видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA) / [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md).
+Практика: [13/](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb), [14/](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb) блок 4; проект — `ImageDataset` уже с `sorted`. EarlyStopping по **val** (не train) — [видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA) / [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) §2.4.
 
 ---
