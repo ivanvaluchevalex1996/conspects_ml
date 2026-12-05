@@ -4,6 +4,8 @@
 
 **Теория:** этот файл (§0–§7, §12–§13); гл.34–35 — в соседних папках · **практика:** [practice/](./practice/README.md)
 
+**Practical ML:** [урок 7 — Моделирование](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) §8 (скелет MLP) · 🎬 [40:08](https://www.youtube.com/watch?v=taKfxeCfMTg&t=2408) · 🎬 [40:33](https://www.youtube.com/watch?v=taKfxeCfMTg&t=2433)
+
 **🟣 Видео ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [MLP и активации (ReLU, GELU)](https://www.youtube.com/watch?v=bVFcZ9uP0og) · [теорема универсальной аппроксимации](https://www.youtube.com/watch?v=uqddSpZft5o)
 
 | § | Ментор | Якорь в конспекте |

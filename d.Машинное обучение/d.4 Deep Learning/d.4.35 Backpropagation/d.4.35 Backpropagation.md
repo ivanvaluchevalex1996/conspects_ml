@@ -4,6 +4,8 @@
 
 **Контекст:** архитектура — [d.4.33](../d.4.33%20Нейрон%20и%20полносвязная%20сеть/d.4.33%20Нейрон%20и%20полносвязная%20сеть.md); активации и лосс — [d.4.34](../d.4.34%20Функции%20активации/d.4.34%20Функции%20активации.md).
 
+**Practical ML:** [урок 7 — Моделирование](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) §8 · 🎬 [40:08](https://www.youtube.com/watch?v=taKfxeCfMTg&t=2408) (обзор DL; детали train — [урок 8](https://www.youtube.com/watch?v=fw5MCeJz53o) · 🎬 [66:50](https://www.youtube.com/watch?v=taKfxeCfMTg&t=4010))
+
 **База:** [d.0](../../d.0%20Градиент%20и%20правило%20цепочки.md) · **разбор руками:** [e.1 micrograd](../../../e.Карпати%20—%20разбираем%20micrograd/e.1%20Карпати%20—%20разбираем%20micrograd.md)
 
 **🟣 Видео:** [Backpropagation explained](https://www.youtube.com/watch?v=R28E0AEy6hc) · [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)
