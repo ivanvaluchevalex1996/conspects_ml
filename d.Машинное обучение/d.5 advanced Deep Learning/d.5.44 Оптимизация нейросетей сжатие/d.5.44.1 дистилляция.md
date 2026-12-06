@@ -6,7 +6,7 @@
 **🟣 Доп. ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [KL-divergence](https://www.youtube.com/watch?v=NquVq-mtAwQ) → KL в loss · [softmax и temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o) → **T** в [§B.1](#b1-размягчённый-softmax-температура-t)  
 **Практика:** [handbook_gl44_практика.ipynb](./practice/handbook_gl44_практика.ipynb).
 
-**Practical ML:** [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §6 (distillation, T, α) · 🎬 [21:00](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1260)
+**Practical ML:** [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §6 (distillation, T, α) · 🎬 **[20:14](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1214)** — начало блока («Следующий метод… **knowledge distillation**»; [youtu.be/fw5MCeJz53o?t=1214](https://youtu.be/fw5MCeJz53o?t=1214)) · формула loss — 🎬 [20:58](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1258)
 
 > **Формулы:** как в **d.5.44** — display-блоки `$$` с `\Large`. В тексте символы без долларов: z, T, α, logits.
 
