@@ -3,7 +3,7 @@
 Закрепление цикла обучения после [d.4.38](../d.4.38%20PyTorch/practice/README.md) (гл. 38 · Basics).
 
 **Главный проект главы** (MNIST / `load_digits`, accuracy ≥ 0.97) — уже в сквозном треке:
-[pytorch дубинин/project](../../../../pytorch/pytorch%20дубинин/project/fashion_mnist.ipynb).
+[🔥 pytorch дубинин/project](../../../../pytorch/pytorch%20дубинин/project/fashion_mnist.ipynb).
 
 ## Задачи (problems)
 

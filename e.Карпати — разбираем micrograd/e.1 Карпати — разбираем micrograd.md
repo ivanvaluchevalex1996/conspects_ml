@@ -1,10 +1,10 @@
-*(Конспект **e.1** — Карпати: разбираем **micrograd** (backprop по графу, MLP с нуля). Не handbook гл. 32–39 — трек **e** на уровне ynote (рядом с `d.Машинное обучение`); карта — [d.4 Deep Learning](../d.Машинное%20обучение/d.4%20Deep%20Learning/d.4%20Deep%20Learning.md) (блок «Трек e»). Код — [micrograd_walkthrough.ipynb](micrograd_walkthrough.ipynb). Теория — [d.0](../d.Машинное%20обучение/d.0%20Градиент%20и%20правило%20цепочки.md), [d.4.33](../d.Машинное%20обучение/d.4%20Deep%20Learning/d.4.33%20Нейрон%20и%20полносвязная%20сеть/d.4.33%20Нейрон%20и%20полносвязная%20сеть.md), [d.4.35](../d.Машинное%20обучение/d.4%20Deep%20Learning/d.4.35%20Backpropagation/d.4.35%20Backpropagation.md) (гл.35).)*
+﻿*(Конспект **e.1** — Карпати: разбираем **micrograd** (backprop по графу, MLP с нуля). Не handbook гл. 32–39 — трек **e** на уровне ynote (рядом с `d.Машинное обучение`); карта — [d.4 Deep Learning](../d.Машинное%20обучение/d.4%20Deep%20Learning/d.4%20Deep%20Learning.md) (блок «Трек e»). Код — [micrograd_walkthrough.ipynb](micrograd_walkthrough.ipynb). Теория — [d.0](../d.Машинное%20обучение/d.0%20Градиент%20и%20правило%20цепочки.md), [d.4.33](../d.Машинное%20обучение/d.4%20Deep%20Learning/d.4.33%20Нейрон%20и%20полносвязная%20сеть/d.4.33%20Нейрон%20и%20полносвязная%20сеть.md), [d.4.35](../d.Машинное%20обучение/d.4%20Deep%20Learning/d.4.35%20Backpropagation/d.4.35%20Backpropagation.md) (гл.35).)*
 
 # e.1. Карпати — разбираем micrograd
 
 **Видео (YouTube):** [building micrograd — backprop с нуля](https://www.youtube.com/watch?v=VMj-3S1tku0) · репо: [karpathy/micrograd](https://github.com/karpathy/micrograd)
 
-**Практика PyTorch (тот же смысл на тензорах):** шаг `backward` / Adam — [pytorch/08](../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb) блок 5; карта курса — [0_как_учить_pytorch.md](../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
+**🔥 Практика PyTorch (Дубинин)** — тот же смысл на тензорах: шаг `backward` / Adam — [🔥 pytorch/08](../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb) блок 5; карта курса — [🔥 0_как_учить_pytorch.md](../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
 
 ---
 

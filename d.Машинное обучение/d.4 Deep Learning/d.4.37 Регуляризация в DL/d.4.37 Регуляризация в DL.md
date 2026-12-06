@@ -1,4 +1,4 @@
-# d.4.37 · ML Handbook гл. 37 — Регуляризация в Deep Learning
+﻿# d.4.37 · ML Handbook гл. 37 — Регуляризация в Deep Learning
 
 **Лекция DLS (YouTube):** [регуляризация](https://www.youtube.com/watch?v=x72-oUjv1ew) · видео «градиентная оптимизация» → [d.4.36](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md)
 
@@ -14,14 +14,14 @@
 | 37.1 | train vs val, переобучение | [§3](#3-метрики-и-валидация-в-dl), [§2.4](#24-early-stopping--остановиться-вовремя) |
 | 37.2 | Dropout train / eval | [§2.2](#dropout--случайно-выключаем-нейроны-на-обучении) · [handbook_gl37_практика.ipynb](./practice/handbook_gl37_практика.ipynb) (§37.2) |
 | 37.3 | weight decay (L2) | [§2.1](#21-через-лосс--штраф-за-большие-веса-weight-decay) |
-| 37.4 | early stopping (по val, не train) | [§2.4](#24-early-stopping--остановиться-вовремя) · [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb) |
+| 37.4 | early stopping (по val, не train) | [§2.4](#24-early-stopping--остановиться-вовремя) · [🔥 pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb) |
 | 37.5 | аугментации | [§2.3](#23-через-данные--аугментации) |
 | 37.6 | BatchNorm (регуляризация) | [§2.2 хвост](#batchnorm-handbook-376--здесь-только-хвост) · теория [d.4.36](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md) §1.4 |
 | 37.7 | dropout vs переобучение (демо) | [handbook_gl37_практика.ipynb](./practice/handbook_gl37_практика.ipynb) (§37.7) |
 | 37.8 | таблица приёмов | [§2.5](#25-итог-по-регуляризации) |
 | — | нормализация входа | [§1](#1-нормализация-входных-данных-пункт-лекции-data-normalization) · [d.4.37.1](./d.4.37.1%20Пример%20—%20нормализация%20и%20один%20шаг%20обучения.md) |
 
-Конец блока DL handbook (33–37). PyTorch гл. 38–39 — папка [pytorch](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
+Конец блока DL handbook (33–37). PyTorch гл. 38–39 — папка [🔥 pytorch](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
 
 ---
 
@@ -29,7 +29,7 @@
 
 **Практика (handbook / Deep-ML):** [handbook_gl37_практика.ipynb](./practice/handbook_gl37_практика.ipynb) + [deep_ml/](./practice/deep_ml/) → гл.37 [dl-regularization](https://mlhandbook-production.up.railway.app/parts/deep-learning/dl-regularization.html).
 
-**Практика PyTorch:** нормализация входа — [pytorch/07](../../../../pytorch/pytorch%20дубинин/07/07_transforms_v2.ipynb); early stop по **val** (не train) — [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); Dropout — [pytorch/15](../../../../pytorch/pytorch%20дубинин/15/15_dropout.ipynb); BatchNorm — [pytorch/16](../../../../pytorch/pytorch%20дубинин/16/16_batchnorm.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
+**🔥 Практика PyTorch (Дубинин):** нормализация входа — [🔥 pytorch/07](../../../../pytorch/pytorch%20дубинин/07/07_transforms_v2.ipynb); early stop по **val** (не train) — [🔥 pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); Dropout — [🔥 pytorch/15](../../../../pytorch/pytorch%20дубинин/15/15_dropout.ipynb); BatchNorm — [🔥 pytorch/16](../../../../pytorch/pytorch%20дубинин/16/16_batchnorm.ipynb); карта → [🔥 0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
 
 Архитектура → [d.4.33](../d.4.33%20Нейрон%20и%20полносвязная%20сеть/d.4.33%20Нейрон%20и%20полносвязная%20сеть.md).  
 Как шагать (SGD → Adam, lr) → [d.4.36](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md).  
@@ -186,7 +186,7 @@ PyTorch: `nn.Dropout(p=0.5)`, обязательно переключать `mod
 
 #### BatchNorm *(handbook §37.6 — здесь только хвост)*
 
-Полная теория, формулы, чеклист «я понял BN» — [d.4.36 §1.4](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md). Числовой разбор W¹, h, W² — [d.4.36.1](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36.1%20Пример%20—%20зачем%20BatchNorm.md). Практика PyTorch → [pytorch/16](../../../../pytorch/pytorch%20дубинин/16/16_batchnorm.ipynb).
+Полная теория, формулы, чеклист «я понял BN» — [d.4.36 §1.4](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md). Числовой разбор W¹, h, W² — [d.4.36.1](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36.1%20Пример%20—%20зачем%20BatchNorm.md). **🔥 Практика (Дубинин)** → [🔥 pytorch/16](../../../../pytorch/pytorch%20дубинин/16/16_batchnorm.ipynb).
 
 Как на [сайте ментора](https://mlhandbook-production.up.railway.app/parts/deep-learning/dl-regularization.html) (§37.6): **BatchNorm** (из [гл. 36](https://mlhandbook-production.up.railway.app/parts/deep-learning/dl-optimization.html)) заодно **слегка регуляризует** — шум от статистик батча мешает сети зубрить. В таблице §2.5 / handbook §37.8: BN/LN ставят **не столько ради регуляризации**, сколько чтобы обучение шло стабильно; побочный регуляризующий эффект — бонус.
 
@@ -218,7 +218,7 @@ PyTorch: `nn.Dropout(p=0.5)`, обязательно переключать `mod
 
 После 3-й эпохи val loss растёт — сеть начала зубрить. Останавливаемся и берём веса с эпохи 3. Обычно ждут несколько эпох без улучшения («терпение», patience), чтобы не остановиться из-за случайного скачка.
 
-В коде ([видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA), [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb)): счётчик `bad` / класс `EarlyStop` + при улучшении val — `torch.save(best)`; после стопа — load best. **Test** — один раз на одной выбранной модели (не перебирать checkpoint’ы, глядя на test: подгонка идёт через *твой выбор*, даже если веса test не «видели»). Практика: [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb).
+В коде ([видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA), [🔥 pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb)): счётчик `bad` / класс `EarlyStop` + при улучшении val — `torch.save(best)`; после стопа — load best. **Test** — один раз на одной выбранной модели (не перебирать checkpoint’ы, глядя на test: подгонка идёт через *твой выбор*, даже если веса test не «видели»). Практика: [🔥 pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb).
 
 **Классификация:** всегда `sorted` при сборке `class_to_idx` + сохранять словарь в checkpoint. Без сортировки после load метки съезжают → accuracy как у случайного угадывания.
 

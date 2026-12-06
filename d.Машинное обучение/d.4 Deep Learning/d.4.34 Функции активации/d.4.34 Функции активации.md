@@ -1,4 +1,4 @@
-# d.4.34 · ML Handbook гл. 34 — Функции активации
+﻿# d.4.34 · ML Handbook гл. 34 — Функции активации
 
 Сайт: [activations.html](https://mlhandbook-production.up.railway.app/parts/deep-learning/activations.html) · [README.md](./README.md)
 
@@ -8,7 +8,7 @@
 
 **Практика:** [practice/](./practice/README.md) · затухание — [§9.2.1](#921-затухающий-градиент--почему-relu-в-скрытых-а-не-sigmoid)
 
-**Практика PyTorch:** активации и loss — [pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb); `Sequential` — [pytorch/09](../../../../pytorch/pytorch%20дубинин/09/09_классы_нейросетей.ipynb), [pytorch/10](../../../../pytorch/pytorch%20дубинин/10/10_создание_нейросетей.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
+**🔥 Практика PyTorch (Дубинин):** активации и loss — [🔥 pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb); `Sequential` — [🔥 pytorch/09](../../../../pytorch/pytorch%20дубинин/09/09_классы_нейросетей.ipynb), [🔥 pytorch/10](../../../../pytorch/pytorch%20дубинин/10/10_создание_нейросетей.ipynb); карта → [🔥 0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
 
 **🟣 Видео ([плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [MLP, ReLU, GELU](https://www.youtube.com/watch?v=bVFcZ9uP0og) · [softmax и temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o) → [§9.3](#93-softmax--активация-выходного-слоя-много-классов) · [cross-entropy](https://www.youtube.com/watch?v=_B5_IirhQIo) → [§10.2](#102-много-классов)
 
@@ -62,7 +62,7 @@ Forward MLP — цепочка **матричных умножений** (сло
 
 #### Handbook 3→4→4→1 (код — только в практике)
 
-Собрать `Sequential`, **41** параметр — тренажёр [handbook_gl33_практика.ipynb](../d.4.33%20Нейрон%20и%20полносвязная%20сеть/practice/handbook_gl33_практика.ipynb) (§33.4). `nn.Linear` / `Sequential` — [pytorch/09](../../../../pytorch/pytorch%20дубинин/09/09_классы_нейросетей.ipynb), [pytorch/10](../../../../pytorch/pytorch%20дубинин/10/10_создание_нейросетей.ipynb).
+Собрать `Sequential`, **41** параметр — тренажёр [handbook_gl33_практика.ipynb](../d.4.33%20Нейрон%20и%20полносвязная%20сеть/practice/handbook_gl33_практика.ipynb) (§33.4). `nn.Linear` / `Sequential` — [🔥 pytorch/09](../../../../pytorch/pytorch%20дубинин/09/09_классы_нейросетей.ipynb), [🔥 pytorch/10](../../../../pytorch/pytorch%20дубинин/10/10_создание_нейросетей.ipynb).
 
 Практика гл.33 (Sequential): [handbook_gl33_практика.ipynb](../d.4.33%20Нейрон%20и%20полносвязная%20сеть/practice/handbook_gl33_практика.ipynb) (§33.4).
 
@@ -539,7 +539,7 @@ $$
 $$
 
 Считают стабильно (max-trick): z_k − max_j z_j − log Σ exp(z_j − max). Deep-ML [#39](https://www.deep-ml.com/problems/39) — `13_deep_ml_deep_learning.py`.  
-**PyTorch:** `nn.CrossEntropyLoss` принимает **логиты**, softmax снаружи не нужен — [pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb).
+**PyTorch:** `nn.CrossEntropyLoss` принимает **логиты**, softmax снаружи не нужен — [🔥 pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb).
 
 ### 9.4. Редкие активации (кратко) + Deep-ML
 
@@ -594,7 +594,7 @@ MLP (этот файл) — универсальный конструктор, �
 На лекции показывали: CNN учит иерархию признаков (low → mid → high), RNN умеет генерировать текст «в стиле» данных.  
 Детали свёрток и RNN — **отдельные** конспекты позже. Сейчас достаточно знать, **когда какую семью звать**.
 
-Трек **recsys/NLP:** видео **17–23 (CNN)** пропускаем одной папкой: [pytorch/17-23_cnn/17-23_cnn_обзор.md](../../../../pytorch/pytorch%20дубинин/17-23_cnn/17-23_cnn_обзор.md). Хватит §9.5 + тот файл; ядро трека позже — эмбеддинги / Transformer. Residual / [#113](https://www.deep-ml.com/problems/113) — только Deep-ML и [13_deep_ml…](../../../../python_base/13_deep_ml_deep_learning.py), когда дойдёшь; в конспекте активаций не разбираем.
+Трек **recsys/NLP:** видео **17–23 (CNN)** пропускаем одной папкой: [🔥 pytorch/17-23_cnn/17-23_cnn_обзор.md](../../../../pytorch/pytorch%20дубинин/17-23_cnn/17-23_cnn_обзор.md). Хватит §9.5 + тот файл; ядро трека позже — эмбеддинги / Transformer. Residual / [#113](https://www.deep-ml.com/problems/113) — только Deep-ML и [13_deep_ml…](../../../../python_base/13_deep_ml_deep_learning.py), когда дойдёшь; в конспекте активаций не разбираем.
 
 ## 10. Как выбрать «голову» сети под задачу
 

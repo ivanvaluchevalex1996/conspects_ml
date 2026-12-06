@@ -1,10 +1,10 @@
-*(Разбор AMP с нуля: autocast, GradScaler, типичный цикл, clipping и accumulation. Якорь в конспекте → [d.4.36 §2.9](d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md). **Practical ML:** [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §6 · 🎬 [17:25](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1045). Практика → [pytorch/24_amp](../../../../pytorch/pytorch%20дубинин/24_amp/24_amp.ipynb).)*
+﻿*(Разбор AMP с нуля: autocast, GradScaler, типичный цикл, clipping и accumulation. Якорь в конспекте → [d.4.36 §2.9](d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md). **Practical ML:** [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §6 · 🎬 [17:25](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1045). **🔥 Практика** → [🔥 pytorch/24_amp](../../../../pytorch/pytorch%20дубинин/24_amp/24_amp.ipynb).)*
 
 ---
 
 ## AMP — Automatic Mixed Precision *(не было у Дубинина; дал ментор)*
 
-Источник: [PyTorch AMP examples](https://docs.pytorch.org/docs/2.15/notes/amp_examples.html). Практика: [pytorch/24_amp](../../../../pytorch/pytorch%20дубинин/24_amp/24_amp.ipynb).
+Источник: [PyTorch AMP examples](https://docs.pytorch.org/docs/2.15/notes/amp_examples.html). Практика: [🔥 pytorch/24_amp](../../../../pytorch/pytorch%20дубинин/24_amp/24_amp.ipynb).
 
 #### Зачем простыми словами
 

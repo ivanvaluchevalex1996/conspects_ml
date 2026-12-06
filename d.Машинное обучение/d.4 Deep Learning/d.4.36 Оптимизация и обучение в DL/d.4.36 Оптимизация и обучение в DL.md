@@ -17,7 +17,7 @@
 | 36.1 | Adam, AdamW, SGD+Momentum | [§2.2–2.5](#22-sgd--базовый-шаг) |
 | 36.2 | инициализация Xavier / He | [§1](#1-инициализация-весов-спрашивают-на-собесах) · [§1.1 нули/симметрия](#11-почему-нельзя-все-веса-0-или-одной-константе) · [§1.2 He/Xavier](#12-какие-случайные-числа) · практика [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.5) |
 | 36.3 | BatchNorm | [§1.4](#14-batch-normalization-batchnorm--нормализация-внутри-сети) · [d.4.36.1](./d.4.36.1%20Пример%20—%20зачем%20BatchNorm.md) · [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.3) |
-| 36.4 | LR schedule, warmup, residual | [§2.6](#26-learning-rate-как-выбрать-и-как-менять) (warmup, cosine, residual); Дубинин [11](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) · [12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); residual — [Deep-ML #113](https://www.deep-ml.com/problems/113) · [13_deep_ml…](../../../../python_base/13_deep_ml_deep_learning.py) |
+| 36.4 | LR schedule, warmup, residual | [§2.6](#26-learning-rate-как-выбрать-и-как-менять) (warmup, cosine, residual); 🔥 [11](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) · [12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); residual — [Deep-ML #113](https://www.deep-ml.com/problems/113) · [13_deep_ml…](../../../../python_base/13_deep_ml_deep_learning.py) |
 | 36.5 | наглядно: инициализация | [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.5) |
 | 36.6 | BN ускоряет обучение | [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) (§36.6) · рецепт — [§2.8](#28-рабочий-рецепт-обучения-handbook-366-совет-ментора) |
 
@@ -29,7 +29,7 @@
 
 **Практика (handbook / Deep-ML):** [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) + [deep_ml/](./practice/deep_ml/) → гл.36 [dl-optimization](https://mlhandbook-production.up.railway.app/parts/deep-learning/dl-optimization.html).
 
-**Практика PyTorch:** один шаг Adam / SGD и lr — [pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb) блок 5; цикл эпох (фикс. lr) — [видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); scheduler — [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); AMP — [d.4.36.2](./d.4.36.2%20Пример%20—%20automatic%20mixed%20precision.md) · [pytorch/24_amp](../../../../pytorch/pytorch%20дубинин/24_amp/24_amp.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
+**🔥 Практика PyTorch (Дубинин):** один шаг Adam / SGD и lr — [🔥 pytorch/08](../../../../pytorch/pytorch%20дубинин/08/08_активации_потери_оптимизатор.ipynb) блок 5; цикл эпох (фикс. lr) — [видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); scheduler — [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); AMP — [d.4.36.2](./d.4.36.2%20Пример%20—%20automatic%20mixed%20precision.md) · [🔥 pytorch/24_amp](../../../../pytorch/pytorch%20дубинин/24_amp/24_amp.ipynb); карта → [🔥 0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
 
 Архитектура MLP — [d.4.33](../d.4.33%20Нейрон%20и%20полносвязная%20сеть/d.4.33%20Нейрон%20и%20полносвязная%20сеть.md); активации — [d.4.34](../d.4.34%20Функции%20активации/d.4.34%20Функции%20активации.md); backprop и батчи — [d.4.35](../d.4.35%20Backpropagation/d.4.35%20Backpropagation.md) §11.3.  
 Что такое градиент, шаг α, правило цепочки, запись ∇ → [d.0](../../d.0%20Градиент%20и%20правило%20цепочки.md).  
@@ -124,7 +124,7 @@ DeepML (θ, m) → [d.3.9](../../d.3%20Classic%20ML/d.3.9%20Линейная%20�
 > **Не путать с регуляризацией «против зубрёжки».** Главное у BN — чтобы `h` / `z = W·h` не скакали по масштабу и обучение не разваливалось. В лекции DLS BN стоит в блоке Regularization рядом с Dropout; канонический разбор — **здесь** (гл. 36). В [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) — хвост §37.6; эффект «чуть меньше переобучения» — побочный.
 
 Числовой разбор «зачем, если h раздулся» (W¹, h, W², градиенты) → [d.4.36.1](./d.4.36.1%20Пример%20—%20зачем%20BatchNorm.md).  
-Практика PyTorch → [pytorch/16](../../../../pytorch/pytorch%20дубинин/16/16_batchnorm.ipynb). Handbook-код → [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) §36.3, §36.6.
+**🔥 Практика (Дубинин)** → [🔥 pytorch/16](../../../../pytorch/pytorch%20дубинин/16/16_batchnorm.ipynb). Handbook-код → [handbook_gl36_практика.ipynb](./practice/handbook_gl36_практика.ipynb) §36.3, §36.6.
 
 **BatchNorm** — нормализация **внутри сети** по мини-батчу: вычесть μ, поделить на σ по батчу, затем масштаб обучаемыми **γ** и **β**.
 
@@ -493,6 +493,8 @@ opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-2)
 
 ### 2.6. Learning rate: как выбрать и как менять
 
+> **Practical ML · урок 8:** карта **Scheduler + четыре рычага** — [конспект](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) (блок «Карта Excalidraw · схема 3», §4–§5) · 🎬 [11:33](https://www.youtube.com/watch?v=fw5MCeJz53o&t=693) (scheduler) · [14:31](https://www.youtube.com/watch?v=fw5MCeJz53o&t=871) (lr/batch/epochs) · [16:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=990) (scheduler ↔ early stop) · валидация — [урок 5](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%205.%20Валидация/Урок%205.%20Валидация.md) §4.
+
 > **§2.6 — про α во времени:** стартовый lr; **warmup** (*разогрев* — **рост** α в начале); **decay** / **scheduler** (*затухание* — **снижение** α дальше). Оптимизатор (§2.2–2.5) при фиксированном α не меняется — меняется только масштаб шага.
 
 α **выбираем мы** (гиперпараметр). Сеть его не учит. Adam/RMSProp подстраивают шаги весов относительно друг друга, но общий масштаб всё равно задаёт α — поэтому его калибруют (и у Adam тоже).
@@ -530,15 +532,15 @@ opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-2)
 
 #### Learning rate schedule (**lr decay** — затухание, **снижение** α)
 
-**Курс Дубинина:** [видео 11 — цикл обучения](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) (ручной / фиксированный lr) · [видео 12 — LR_Scheduler](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) · карта [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
+**🔥 Курс Дубинина:** [видео 11 — цикл обучения](https://www.youtube.com/watch?v=QZ-vKDAaThY) · [🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) (ручной / фиксированный lr) · [видео 12 — LR_Scheduler](https://www.youtube.com/watch?v=oWevpnv3RI0) · [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) · карта [🔥 0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
 
-**Главная идея:** α (learning rate) **не обязан быть константой** на все эпохи. В процессе обучения им можно **управлять**: уменьшить вручную ([видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY), [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb)) или через **scheduler** ([видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0), [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); `scheduler.step()` обычно раз в эпоху).
+**Главная идея:** α (learning rate) **не обязан быть константой** на все эпохи. В процессе обучения им можно **управлять**: уменьшить вручную ([видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY), [🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb)) или через **scheduler** ([видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0), [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); `scheduler.step()` обычно раз в эпоху).
 
 > Аналогия: паркуешься. Через весь город едешь быстро, а у парковочного места — медленно, по сантиметру. Если подъезжать к месту на скорости 60 — проскочишь.
 
 Так и с α: в начале крупные шаги (быстро подойти к минимуму), в конце — мелкие (аккуратно в него попасть). Поэтому α **уменьшают** по ходу обучения.
 
-Пример StepLR: α = 0.01 → на 10-й эпохе 0.001 → на 20-й 0.0001 (в коде — [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) §1).
+Пример StepLR: α = 0.01 → на 10-й эпохе 0.001 → на 20-й 0.0001 (в коде — [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) §1).
 
 | Схема | Идея |
 | --- | --- |
@@ -550,7 +552,7 @@ opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-2)
 | `CosineAnnealingLR` | α по **косинусу** от стартового до минимума за фиксированное число эпох — популярный decay в DL |
 | **warmup** (*разогрев*, **рост** α) + cosine | первые N шагов/эпох **плавно поднять** α от 0 (или малого) до рабочего; дальше **decay** (снижение): cosine или step |
 
-`StepLR` / `MultiStepLR` / `ExponentialLR` / `ReduceLROnPlateau` — разобраны в [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb). `LambdaLR` / cosine / warmup — в конспекте ниже; в курсе Дубинина отдельного видео нет.
+`StepLR` / `MultiStepLR` / `ExponentialLR` / `ReduceLROnPlateau` — разобраны в [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb). `LambdaLR` / cosine / warmup — в конспекте ниже; в курсе Дубинина отдельного видео нет.
 
 > **Warmup** (*разогрев*) — **не** **decay** (*затухание*): warmup = α **растёт** в начале; decay = α **убывает** потом.
 
@@ -561,19 +563,19 @@ opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-2)
 1. **Warmup** (*разогрев*) — в начале веса «сырые», градиенты шумные; резкий большой lr опасен. Первые ~сотни–тысячи шагов (зависит от задачи) α **плавно растёт** (возрастает) от нуля (или малого) до целевого, например `3e-4`.
 2. **Decay** (*затухание lr*) — после warmup α **снижают** (убывает): step/exponential или чаще **cosine** — вначале крупные шаги для скорости, в конце мелкие для доводки.
 
-В PyTorch warmup часто делают через `LambdaLR` / `SequentialLR` (сначала линейный разгон, потом `CosineAnnealingLR`) или готовые рецепты в тренировочных скриптах. Идея и ручной decay — [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb).
+В PyTorch warmup часто делают через `LambdaLR` / `SequentialLR` (сначала линейный разгон, потом `CosineAnnealingLR`) или готовые рецепты в тренировочных скриптах. Идея и ручной decay — [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb).
 
 На собесе: «warmup стабилизирует старт; cosine decay — плавное затухание lr к концу обучения».
 
-**Связь с [видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY)** ([pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb)). Автор на регрессии: 50 эпох → **остановить** → руками новый Adam с меньшим lr → ещё эпохи. То же без остановки: например  
-`MultiStepLR(opt, milestones=[50], gamma=0.1)` — на 50-й эпохе lr умножится сам ([pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) §2).  
-Если заранее не знаешь «на какой эпохе», удобнее `ReduceLROnPlateau` (снизит lr, когда val перестанет улучшаться; `pytorch/12` **§3**). Это как раз сценарий «уменьшил lr и **продолжил** на тех же весах» — см. абзац ниже; модель **не** учат с нуля.
+**Связь с [видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY)** ([🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb)). Автор на регрессии: 50 эпох → **остановить** → руками новый Adam с меньшим lr → ещё эпохи. То же без остановки: например  
+`MultiStepLR(opt, milestones=[50], gamma=0.1)` — на 50-й эпохе lr умножится сам ([🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) §2).  
+Если заранее не знаешь «на какой эпохе», удобнее `ReduceLROnPlateau` (снизит lr, когда val перестанет улучшаться; 🔥 `pytorch/12` **§3**). Это как раз сценарий «уменьшил lr и **продолжил** на тех же весах» — см. абзац ниже; модель **не** учат с нуля.
 
 В курсе Дубинина ([видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0)) первый график у `LambdaLR` — часто график **самого lr по эпохам**, не лосса: видно, что расписание реально меняет шаг. «Больший lr быстрее роняет лосс, но риск перескока» — из таблицы про разные α выше, не из того графика.
 
 На собесе: «lr schedule помогает дообучить, когда с фиксированным lr уже не ползёт».
 
-**Практика:** [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb).
+**🔥 Практика (Дубинин):** [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb).
 
 #### Дообучить с меньшим lr или учить с нуля? *(чтобы не путать с подбором гиперпараметров)*
 
@@ -581,7 +583,7 @@ opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-2)
 
 | Ситуация | Что делать | Почему |
 | --- | --- | --- |
-| **Один прогон:** loss/метрика на плато, переобучения нет | **Уменьшить lr и продолжить** на тех же весах | Веса уже хорошие. Вручную ([видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY)) **или scheduler** (таблица выше: `MultiStepLR` / `StepLR` / `ReduceLROnPlateau`). Практика — [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) |
+| **Один прогон:** loss/метрика на плато, переобучения нет | **Уменьшить lr и продолжить** на тех же весах | Веса уже хорошие. Вручную ([видео 11](https://www.youtube.com/watch?v=QZ-vKDAaThY)) **или scheduler** (таблица выше: `MultiStepLR` / `StepLR` / `ReduceLROnPlateau`). Практика — [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) |
 | **Сравниваешь настройки** (другой стартовый lr, ширина сети, …) | Каждую конфигурацию **с нуля** | Иначе нечестное сравнение. Как в [d.2.4](../d.2%20Линейные%20модели%20метрические%20методы/d.2.4%20Главное%20из%20дз%20по%20KNN%20и%20лин%20классификатору.md) |
 | Сильно поменял задачу/данные/архитектуру или после явного переобучения | Обычно **с нуля** (или чекпоинт «до порчи») | Старые веса заточены под другие условия |
 
@@ -621,7 +623,7 @@ $$
 | активации | **ReLU** (vision/MLP) или **GELU** (трансформеры) — [d.4.34](../d.4.34%20Функции%20активации/d.4.34%20Функции%20активации.md) |
 | нормализация внутри сети | **BatchNorm** (батчи) / **LayerNorm** (seq) — §1.3–§1.4; слабая регуляризация BN — [d.4.37 §37.6](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) |
 | инициализация | **He/Kaiming** под ReLU — §1 |
-| lr | **warmup** + **cosine** (или step/plateau) — [§2.6](#26-learning-rate-как-выбрать-и-как-менять); step/plateau — [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) |
+| lr | **warmup** + **cosine** (или step/plateau) — [§2.6](#26-learning-rate-как-выбрать-и-как-менять); step/plateau — [видео 12](https://www.youtube.com/watch?v=oWevpnv3RI0) · [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb) |
 | не переобучиться | **early stopping** по **val** (не train), dropout, weight decay — [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) §2.4 |
 | очень глубокая сеть | **residual** \(y=x+F(x)\) — §2.6, [#113](https://www.deep-ml.com/problems/113) |
 

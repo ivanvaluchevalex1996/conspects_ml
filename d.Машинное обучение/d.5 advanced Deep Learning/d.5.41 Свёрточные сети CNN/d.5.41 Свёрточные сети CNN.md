@@ -1,8 +1,8 @@
-# d.5.41 · Свёрточные сети (CNN)
+﻿# d.5.41 · Свёрточные сети (CNN)
 
 **Конспект к ML Handbook · [гл. 41 — CNN на сайте](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html)** · [README.md](./README.md) · [карта d.5](../d.5%20advanced%20Deep%20Learning.md)
 
-**Метки:** 🔵 **ментор (handbook)** — что учить по программе · 🟠 **Дубинин (PyTorch)** — видео 17–23 · без метки — твой конспект (§0, §8, NLP/recsys).
+**Метки:** 🔵 **ментор (handbook)** — что учить по программе · 🔥 **Дубинин (PyTorch)** — видео 17–23 · без метки — твой конспект (§0, §8, NLP/recsys).
 
 **Practical ML:** [урок 3](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%203.%20Продвинутые%20задачи%20в%20ML&DL.md) — сегментация / детекция (обзор) · [урок 7 — Моделирование](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) §8 (CNN) · 🎬 [53:57](https://www.youtube.com/watch?v=taKfxeCfMTg&t=3237) · [урок 8](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §3 (**AdamP**, **MadGrad** + ConvNeXt) · 🎬 [8:05](https://www.youtube.com/watch?v=fw5MCeJz53o&t=485)
 
@@ -11,10 +11,10 @@
 | Источник | Как узнать в файле | Ссылка |
 | --- | --- | --- |
 | 🔵 **ML Handbook (ментор)** | `*(handbook 41.x)*` в заголовке §2–§7 · таблица ниже | [cnn.html](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) |
-| 🟠 **Дубинин · PyTorch** | таблица «Видео 17–23» · строка `🟠` в начале § | [плейлист](https://www.youtube.com/playlist?list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1) · [обзор CNN в репо](../../../../pytorch/pytorch%20дубинин/17-23_cnn/17-23_cnn_обзор.md) |
+| 🔥 **Дубинин · PyTorch** | таблица «Видео 17–23» · строка `🔥` в начале § | [плейлист](https://www.youtube.com/playlist?list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1) · [🔥 обзор CNN](../../../../pytorch/pytorch%20дубинин/17-23_cnn/17-23_cnn_обзор.md) |
 | **Конспект** | §0, §1, §8, §9–§11 | связки с d.5.40 / recsys, собес, шпаргалка |
 
-Превью 🔵/🟠: **Ctrl+K V** ([`.vscode/conspect-sources.css`](../../../../.vscode/conspect-sources.css)) — если в CSS добавлены стили для 🟠.
+Превью 🔵/🔥: **Ctrl+K V** ([`.vscode/conspect-sources.css`](../../../../.vscode/conspect-sources.css)) — если в CSS добавлены стили для меток источников.
 
 ---
 
@@ -32,7 +32,7 @@
 
 ---
 
-#### 🟠 **▸ Дубинин (PyTorch)** · видео 17–23 · [карта курса](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md)
+#### 🔥 Дубинин (PyTorch) · видео 17–23 · [🔥 карта курса](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md)
 
 | № | Тема | YouTube | § конспекта |
 | ---: | --- | --- | --- |
@@ -75,7 +75,7 @@
 
 ## 2. Свёртка *(handbook 41.1)*
 
-> **🔵 Ментор:** [41.1](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🟠 Дубинин:** [видео 17](https://www.youtube.com/watch?v=OKx1GsT1q9c&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=17)
+> **🔵 Ментор:** [41.1](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🔥 Дубинин:** [видео 17](https://www.youtube.com/watch?v=OKx1GsT1q9c&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=17)
 
 **Свёртка** — маленькое ядро (фильтр) k×k **скользит** по изображению; в каждой позиции — взвешенная сумма пикселей под окном.
 
@@ -90,7 +90,7 @@
 
 ## 3. Каналы и карты признаков *(handbook 41.2)*
 
-> **🔵 Ментор:** [41.2](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🟠 Дубинин:** [видео 17](https://www.youtube.com/watch?v=OKx1GsT1q9c&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=17)
+> **🔵 Ментор:** [41.2](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🔥 Дубинин:** [видео 17](https://www.youtube.com/watch?v=OKx1GsT1q9c&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=17)
 
 RGB → **3 канала** входа. Один фильтр 3×k×k покрывает **все** входные каналы сразу.
 
@@ -106,7 +106,7 @@ PyTorch: `nn.Conv2d(C_in, C_out, kernel_size=3, padding=1)`
 
 ## 4. Padding и stride *(handbook 41.3)*
 
-> **🔵 Ментор:** [41.3](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🟠 Дубинин:** [видео 17](https://www.youtube.com/watch?v=OKx1GsT1q9c&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=17)
+> **🔵 Ментор:** [41.3](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🔥 Дубинин:** [видео 17](https://www.youtube.com/watch?v=OKx1GsT1q9c&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=17)
 
 | Параметр | Зачем |
 | --- | --- |
@@ -126,7 +126,7 @@ $$
 
 ## 5. Пулинг *(handbook 41.4)*
 
-> **🔵 Ментор:** [41.4](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🟠 Дубинин:** [видео 19](https://www.youtube.com/watch?v=8KzWA8v_uIU&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=19)
+> **🔵 Ментор:** [41.4](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🔥 Дубинин:** [видео 19](https://www.youtube.com/watch?v=8KzWA8v_uIU&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=19)
 
 **Pooling** сжимает карту: окно 2×2 → одно число.
 
@@ -141,7 +141,7 @@ $$
 
 ## 6. Из чего собрана CNN *(handbook 41.5)*
 
-> **🔵 Ментор:** [41.5](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🟠 Дубинин:** [18](https://www.youtube.com/watch?v=gS48_UUq7VU&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=18) · [20–22](https://www.youtube.com/playlist?list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1) (VGG / ResNet / U-Net)
+> **🔵 Ментор:** [41.5](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🔥 Дубинин:** [18](https://www.youtube.com/watch?v=gS48_UUq7VU&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=18) · [20–22](https://www.youtube.com/playlist?list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1) (VGG / ResNet / U-Net)
 
 Типовый скелет:
 
@@ -165,7 +165,7 @@ $$\Large \text{вход} \to [\,\text{Conv} \to \text{ReLU} \to \text{Pool}\,] \
 
 ## 7. Аугментация *(handbook 41.6)*
 
-> **🔵 Ментор:** [41.6](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🟠 Дубинин:** [видео 7 — Transforms](https://www.youtube.com/watch?v=9ZnQch_O6xE&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=8)
+> **🔵 Ментор:** [41.6](https://mlhandbook-production.up.railway.app/parts/deep-learning/cnn.html) · **🔥 Дубинин:** [видео 7 — Transforms](https://www.youtube.com/watch?v=9ZnQch_O6xE&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=8)
 
 Поворот, отражение, кроп, яркость — **метка не меняется**, данных «как бы» больше. `torchvision.transforms`: `RandomHorizontalFlip`, `Normalize` под ImageNet — стандарт при [transfer learning](../d.5.42%20Transfer%20learning/d.5.42%20Transfer%20learning.md).
 

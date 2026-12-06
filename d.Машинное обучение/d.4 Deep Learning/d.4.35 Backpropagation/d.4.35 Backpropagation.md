@@ -1,4 +1,4 @@
-# d.4.35 · ML Handbook гл. 35 — Backpropagation
+﻿# d.4.35 · ML Handbook гл. 35 — Backpropagation
 
 Сайт: [backprop.html](https://mlhandbook-production.up.railway.app/parts/deep-learning/backprop.html) · [README.md](./README.md)
 
@@ -12,7 +12,7 @@
 
 **Практика:** [practice/](./practice/README.md)
 
-**Практика PyTorch:** autograd — [pytorch/03](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb); цикл `zero_grad` / `backward` / `step` — [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); save/load — [pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb); val и early stop (по **val**, не train) — [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); карта → [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
+**🔥 Практика PyTorch (Дубинин):** autograd — [🔥 pytorch/03](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb); цикл `zero_grad` / `backward` / `step` — [🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb); save/load — [🔥 pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb); val и early stop (по **val**, не train) — [🔥 pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb); карта → [🔥 0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md). Кратко — [README.md](./README.md).
 
 | § | Ментор | Якорь здесь |
 |:---:|:---|:---|
@@ -52,7 +52,7 @@
 
 **Практика handbook гл.35** (XOR NumPy → PyTorch → grad check; Deep-ML [#25](https://www.deep-ml.com/problems/25), [#26](https://www.deep-ml.com/problems/26)): [handbook_gl35_практика.ipynb](./practice/handbook_gl35_практика.ipynb) + [deep_ml/](./practice/deep_ml/) — **до** полного цикла на батчах.
 
-**Практика в коде (курс):** [pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) блок 1 — `zero_grad` → `backward` → `step`; §11.2 ниже = зачем это разные строки.
+**Практика в коде (курс):** [🔥 pytorch/11](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) блок 1 — `zero_grad` → `backward` → `step`; §11.2 ниже = зачем это разные строки.
 
 ### 11.2. Backpropagation — что запомнить
 
@@ -87,7 +87,7 @@ loss.backward()         # записать градиент текущего б�
 optimizer.step()        # сдвинуть веса
 ```
 
-Это особенность autograd, не отдельная теория оптимизации. Практика: урок [03/](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb) (накопление `.grad`), цикл — [11/](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) блок 1.
+Это особенность autograd, не отдельная теория оптимизации. Практика: урок [🔥 03/](../../../../pytorch/pytorch%20дубинин/03/03_знакомство_с_pytorch.ipynb) (накопление `.grad`), цикл — [🔥 11/](../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb) блок 1.
 
 #### Пример: как градиент идёт назад
 
@@ -192,7 +192,7 @@ optimizer.step()        # сдвинуть веса
 
 Сначала уверенно: слой → активация → голова → лосс → идея обучения. Потом [d.4.36](../d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md) → [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md).
 
-### 11.5. Сохранение лучших весов ([видео 13](https://www.youtube.com/watch?v=gVyK6Riky20) · [pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb))
+### 11.5. Сохранение лучших весов ([видео 13](https://www.youtube.com/watch?v=gVyK6Riky20) · [🔥 pytorch/13](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb))
 
 Веса в RAM пропадают (закрыл ноутбук, сбой, ушёл в переобучение). Save/load — заморозить нужный момент на диск и достать обратно.
 
@@ -248,10 +248,10 @@ if best_val - val_loss > threshold:
 
 **`map_location="cpu"`** — файл писали на GPU, открываешь без GPU.
 
-**Классификация — не забыть ([видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA) · [pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb)):**
+**Классификация — не забыть ([видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA) · [🔥 pytorch/14](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb)):**
 1. Папки классов собирать через **`sorted`**, иначе `class_to_idx` может плавать → после load accuracy ≈ 1/число_классов (на 10 классах ~10%), хотя веса нормальные.
 2. В checkpoint рядом с весами сохранять **`class_to_idx`** — какая метка что значит; пригодится при load на другом ПК / в проде.
 
-Практика: [13/](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb), [14/](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb) блок 4; проект — `ImageDataset` уже с `sorted`. EarlyStopping по **val** (не train) — [видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA) / [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) §2.4.
+Практика: [🔥 13/](../../../../pytorch/pytorch%20дубинин/13/13_save_load.ipynb), [🔥 14/](../../../../pytorch/pytorch%20дубинин/14/14_early_stopping.ipynb) блок 4; проект — `ImageDataset` уже с `sorted`. EarlyStopping по **val** (не train) — [видео 14](https://www.youtube.com/watch?v=ctFMYYVj6ZA) / [d.4.37](../d.4.37%20Регуляризация%20в%20DL/d.4.37%20Регуляризация%20в%20DL.md) §2.4.
 
 ---

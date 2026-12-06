@@ -1,8 +1,8 @@
-# d.5.42 · Transfer learning (трансферное обучение)
+﻿# d.5.42 · Transfer learning (трансферное обучение)
 
 **🔵 ML Handbook (ментор):** [transfer-learning.html · гл. 42](https://mlhandbook-production.up.railway.app/parts/deep-learning/transfer-learning.html) · [README.md](./README.md) · [карта d.5](../d.5%20advanced%20Deep%20Learning.md)
 
-**Метки:** 🔵 **ментор (handbook)** · 🟣 **лекция YouTube** · 🟣 **Practical ML · урок 8** · 🟠 **Дубинин (PyTorch)** · без метки — конспект (§0, §5 recsys, шпаргалка).
+**Метки:** 🔵 **ментор (handbook)** · 🟣 **лекция YouTube** · 🟣 **Practical ML · урок 8** · 🔥 **Дубинин (PyTorch)** · без метки — конспект (§0, §5 recsys, шпаргалка).
 
 **Practical ML:** [урок 2](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%202.%20Задача%20и%20таргет.%20Метрики%20и%20функции%20потерь.md) — доучивание энкодера под поиск · [урок 7 — Моделирование](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) §2 **a)** · [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §1 · ролик [Урок 8. Процесс тренировки](https://www.youtube.com/watch?v=fw5MCeJz53o) · **таймкоды transfer** — таблица ниже (🟣 Practical ML).
 
@@ -45,7 +45,7 @@
 | [§3](#3-таблица-данные--похожесть-handbook-423) | сколько данных, похожесть домена |
 | [§4](#4-nlp-и-lora-handbook-424) | NLP / адаптеры (если есть в ролике) |
 
-#### 🟠 **▸ Дубинин (PyTorch)** · плейлист [«Нейросети с PyTorch»](https://www.youtube.com/playlist?list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1) · [видео 23 — Transfer Learning](https://www.youtube.com/watch?v=M0iB56Vwy64&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=23)
+#### 🔥 Дубинин (PyTorch) · плейлист [«Нейросети с PyTorch»](https://www.youtube.com/playlist?list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1) · [видео 23 — Transfer Learning](https://www.youtube.com/watch?v=M0iB56Vwy64&list=PLBP4Q3FNSLK2rtGPBsK-aMAetYj-8yg_1&index=23)
 
 Та же **практика по смыслу**, что handbook: датасет **пчёлы / муравьи** (статья [transfer learning в доке PyTorch](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)), сравнение **с нуля vs transfer**, заморозка **`features`**, учится **`classifier`**, `requires_grad`, ~**10 эпох**. Модель — **своя CNN** из курса (`features` + `classifier`), не `ResNet18.layer4` как на сайте ментора.
 
@@ -57,7 +57,7 @@
 | ~6:20 | два класса: пчёлы и муравьи |
 | ~12:50+ | `features` заморожен, учится классификатор |
 
-Полный код в ролике + ноутбук курса (ссылка в описании видео). У себя под **handbook / ментор:** [handbook_gl42_hymenoptera_решения.ipynb](./practice/handbook_gl42_hymenoptera_решения.ipynb) (**ResNet-18**, шаги 1–2–3). Обзор CNN-блока: [17–23](../../../../pytorch/pytorch%20дубинин/17-23_cnn/17-23_cnn_обзор.md) · [§6](#6-практика-handbook--мини-проект).
+Полный код в ролике + ноутбук курса (ссылка в описании видео). У себя под **handbook / ментор:** [handbook_gl42_hymenoptera_решения.ipynb](./practice/handbook_gl42_hymenoptera_решения.ipynb) (**ResNet-18**, шаги 1–2–3). Обзор CNN-блока: [🔥 17–23](../../../../pytorch/pytorch%20дубинин/17-23_cnn/17-23_cnn_обзор.md) · [§6](#6-практика-handbook--мини-проект).
 
 **Практика handbook (сайт):** [practice/](./practice/README.md) · [handbook_gl42_практика.ipynb](./practice/handbook_gl42_практика.ipynb)
 
@@ -167,7 +167,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 
 ## 6. Практика (handbook · мини-проект)
 
-> **🔵 Ментор:** [transfer-learning.html · практика](https://mlhandbook-production.up.railway.app/parts/deep-learning/transfer-learning.html) · **🟠 Дубинин:** [видео 23](https://www.youtube.com/watch?v=M0iB56Vwy64) · **код у себя:** [practice/](./practice/README.md) · [handbook_gl42_практика.ipynb](./practice/handbook_gl42_практика.ipynb)
+> **🔵 Ментор:** [transfer-learning.html · практика](https://mlhandbook-production.up.railway.app/parts/deep-learning/transfer-learning.html) · **🔥 Дубинин:** [видео 23](https://www.youtube.com/watch?v=M0iB56Vwy64) · **код у себя:** [practice/](./practice/README.md) · [handbook_gl42_практика.ipynb](./practice/handbook_gl42_практика.ipynb)
 
 **Датасет:** [Hymenoptera](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) (пчёлы / муравьи, ~240 train). **Модель:** `torchvision` **ResNet-18**, веса ImageNet.
 
@@ -184,7 +184,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 | Источник | Код практики |
 | --- | --- |
 | **🔵 handbook / ноутбук** | `ResNet18`, `fc`, fine-tune **`layer4`**, аугментации ImageNet |
-| **🟠 Дубинин, [видео 23](https://www.youtube.com/watch?v=M0iB56Vwy64&t=344)** | тот же **hymenoptera_data**, своя сеть **`features` + `classifier`**, сравнение с обучением с нуля |
+| **🔥 Дубинин, [видео 23](https://www.youtube.com/watch?v=M0iB56Vwy64&t=344)** | тот же **hymenoptera_data**, своя сеть **`features` + `classifier`**, сравнение с обучением с нуля |
 | **PyTorch tutorial** | эталон, близко к handbook | Цикл обучения: [d.4.35](../../d.4%20Deep%20Learning/d.4.35%20Backpropagation/d.4.35%20Backpropagation.md), DataLoader/transforms: Дубинин `04–07`, `11`.
 
 **Два этапа во времени (если val после шага 1 слабый):** сначала только `fc`, потом `layer4` + новый `optimizer` — см. обсуждение param groups в [§2](#2-два-режима-handbook-422).

@@ -1,10 +1,10 @@
-> **Deep-ML [#29](https://www.deep-ml.com/problems/29)** — та же идея, что в §2.1: `shuffle_data` в [12_deep_ml_machine_learning.py](../../../../python_base/12_deep_ml_machine_learning.py).
+﻿> **Deep-ML [#29](https://www.deep-ml.com/problems/29)** — та же идея, что в §2.1: `shuffle_data` в [12_deep_ml_machine_learning.py](../../../../python_base/12_deep_ml_machine_learning.py).
 
 *(По [статье Яндекс.Хендбука 3.2](https://education.yandex.ru/handbook/ml/article/kross-validaciya). Стиль: подробный, с аналогиями, пошаговыми примерами и интуитивным объяснением)*
 
 *(Напоминание: следующий параграф 3.3 — «Подбор гиперпараметров».)*
 
-**Практика PyTorch:** смысл train/val/test — видео 2 курса + [0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md); разбиения в данных — [04/](../../../../pytorch/pytorch%20дубинин/04/04_dataset_dataloader_1.ipynb)–[06/](../../../../pytorch/pytorch%20дубинин/06/06_dataset_dataloader_3.ipynb); переобучение коротко — [d.1.4](../../d.1%20Введение%20в%20мл/d.1.4%20Переобучение.md).
+**🔥 Практика PyTorch (Дубинин):** смысл train/val/test — видео 2 курса + [🔥 0_как_учить_pytorch.md](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md); разбиения в данных — [🔥 04/](../../../../pytorch/pytorch%20дубинин/04/04_dataset_dataloader_1.ipynb)–[🔥 06/](../../../../pytorch/pytorch%20дубинин/06/06_dataset_dataloader_3.ipynb); переобучение коротко — [d.1.4](../../d.1%20Введение%20в%20мл/d.1.4%20Переобучение.md).
 
 **Practical ML:** шпаргалка курса — [Урок 5. Валидация](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%205.%20Валидация/Урок%205.%20Валидация.md) · полная таблица «раздел d.3.2 ↔ файлы урока 5» — **§14** · [Урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §7 (подбор HP) · 🎬 [29:14](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1754)
 
