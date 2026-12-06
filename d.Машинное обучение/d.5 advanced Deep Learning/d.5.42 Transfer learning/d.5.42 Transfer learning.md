@@ -2,9 +2,9 @@
 
 **🔵 ML Handbook (ментор):** [transfer-learning.html · гл. 42](https://mlhandbook-production.up.railway.app/parts/deep-learning/transfer-learning.html) · [README.md](./README.md) · [карта d.5](../d.5%20advanced%20Deep%20Learning.md)
 
-**Метки:** 🔵 **ментор (handbook)** · 🟣 **лекция YouTube** · 🟠 **Дубинин (PyTorch)** · без метки — конспект (§0, §5 recsys, шпаргалка).
+**Метки:** 🔵 **ментор (handbook)** · 🟣 **лекция YouTube** · 🟣 **Practical ML · урок 8** · 🟠 **Дубинин (PyTorch)** · без метки — конспект (§0, §5 recsys, шпаргалка).
 
-**Practical ML:** [урок 2](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%202.%20Задача%20и%20таргет.%20Метрики%20и%20функции%20потерь.md) — доучивание энкодера под поиск · [урок 7 — Моделирование](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) §2 **a)** · [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §1 (pretrain, freeze vs full FT) · 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49)
+**Practical ML:** [урок 2](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%202.%20Задача%20и%20таргет.%20Метрики%20и%20функции%20потерь.md) — доучивание энкодера под поиск · [урок 7 — Моделирование](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) §2 **a)** · [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) §1 · ролик [Урок 8. Процесс тренировки](https://www.youtube.com/watch?v=fw5MCeJz53o) · **таймкоды transfer** — таблица ниже (🟣 Practical ML).
 
 #### 🔵 **▸ Handbook (ментор)** · карта гл. 42
 
@@ -15,6 +15,22 @@
 | 42.3 | сколько размораживать | [§3](#3-таблица-данные--похожесть-handbook-423) |
 | 42.4 | NLP, LoRA | [§4](#4-nlp-и-lora-handbook-424) |
 | — | собес | [§7](#7-перед-собесом-mle--ml-инженер) |
+
+---
+
+#### 🟣 **▸ Practical ML (Тимакин)** · [Урок 8 — Процесс тренировки](https://www.youtube.com/watch?v=fw5MCeJz53o) · [конспект §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md)
+
+Не отдельный ролик про transfer — блок **Start → Pretrain** в начале урока 8. Здесь — только места, где лектор говорит про **pretrain / freeze vs fine-tune** (остальной урок 8 — optimizers, scheduler, HP → тот же конспект).
+
+| Время | О чём в ролике | § этого файла |
+| --- | --- | --- |
+| [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) | **Pre-trained** weights, transfer learning; на слайде **Pretrain / Modification / Initialization** | [§2](#2-два-режима-handbook-422) · [§1](#1-почему-работает-handbook-421) |
+| [2:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=150) | **Hugging Face**, **RuBERT**, где «добыть» веса (соревнования, arXiv, GitHub) | [§0](#0-зачем-тебе-nlp--recsys) · [§4](#4-nlp-и-lora-handbook-424) |
+| [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) | **Учебник:** заморозить backbone, учить голову · **Практика лектора:** **fine-tuning** (разморозить **часть или всю** сеть), pretrain = инициализация; freeze **BatchNorm** при очень малом batch | [§2](#2-два-режима-handbook-422) · [§3](#3-таблица-данные--похожесть-handbook-423) |
+| [4:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=270) | **Xavier / He** для слоёв **без** чужих весов (не про freeze, а про init рядом с transfer) | [d.4.36](../../d.4%20Deep%20Learning/d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36%20Оптимизация%20и%20обучение%20в%20DL.md) §1 · [урок 8 §1](https://www.youtube.com/watch?v=fw5MCeJz53o&t=270) |
+| [32:31](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1951) | Итог training: первый шаг — **pretrain**, дальше opt / scheduler | [§8](#8-шпаргалка) |
+
+**Лектор в одну фразу:** feature extraction **не использует** → сразу **fine-tuning** · главные таймкоды 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) · 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210).
 
 ---
 
@@ -74,18 +90,20 @@ CNN-база: [d.5.41](../d.5.41%20Свёрточные%20сети%20CNN/d.5.41%
 | ранние слои | границы, цвет, текстуры — **универсально** |
 | поздние | части, объекты — **специфика** задачи |
 
-Перенос: **тело** сети уже извлекает полезные признаки; на своей задаче меняют **голову** и чуть подкручивают верхние слои.
+Перенос: **тело** сети уже извлекает полезные признаки; на своей задаче меняют **голову** и чуть подкручивают верхние слои (в Practical ML чаще **всю** сеть — 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210)).
 
 В **тексте** то же: нижние слои трансформера — морфология/синтаксис; верхние — под задачу (тональность, NER).
 
 ---
 
-## 2. Два режима *(handbook 42.2)*
+## 2. Два режима *(handbook 42.2)* · 🎬 Practical ML [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) · [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210)
+
+> **Practical ML · урок 8** ([конспект §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md)): 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) — pretrain на карте training; 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) — **учебник** (freeze + голова) vs **fine-tuning** (разморозить **часть или всю** сеть). Лектор **не пользуется feature extraction** в своих задачах. **Feature extraction** ниже — термин handbook и шаг §6 на hymenoptera; на собесе режимы **знать**, в пайплайне Practical ML ориентир — **fine-tune**.
 
 | Режим | Что делаем | Когда |
 | --- | --- | --- |
-| **Feature extraction** | `requires_grad=False` на теле; учим **только новую голову** | мало данных |
-| **Fine-tuning** | размораживаем часть/всё; **малый lr**, чтобы не «забить» признаки | больше данных, нужен выигрыш в качестве |
+| **Feature extraction** | `requires_grad=False` на теле; учим **только новую голову** | очень мало данных, первый прогон, учебная практика §6 |
+| **Fine-tuning** | размораживаем часть или **всю** сеть; **малый lr** на претрейн · 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) | **дефолт лектора Practical ML** и типичный прод |
 
 **PyTorch (идея):**
 
@@ -107,13 +125,13 @@ Vision: `torchvision.models.resnet18(weights=DEFAULT)` → заменить `fc`
 
 ---
 
-## 3. Таблица: данные × похожесть *(handbook 42.3)*
+## 3. Таблица: данные × похожесть *(handbook 42.3)* · 🎬 Practical ML [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210)
 
 | Данных | Задача похожа на претрейн | Действие |
 | --- | --- | --- |
-| мало | да | заморозить всё, учить голову |
+| мало | да | handbook §6: **сначала** голова при freeze; Practical ML чаще сразу **fine-tune** с малым lr — 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) · [урок 8 §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) |
 | мало | нет | заморозить ранние, доучить поздние |
-| много | да | fine-tune всего с малым lr |
+| много | да | **fine-tune всего** с малым lr на backbone · 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) |
 | много | нет | fine-tune всего (или с нуля, но с претрейном быстрее) |
 
 **Ошибка новичка:** большой lr на всей BERT → катастрофическое забывание претрейна.
@@ -122,9 +140,9 @@ Vision: `torchvision.models.resnet18(weights=DEFAULT)` → заменить `fc`
 
 ---
 
-## 4. NLP и LoRA *(handbook 42.4)*
+## 4. NLP и LoRA *(handbook 42.4)* · 🎬 Practical ML [2:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=150)
 
-**Стандарт NLP:**
+**Стандарт NLP** (веса с HF — в ролике 🎬 [2:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=150): **RuBERT**, откуда брать чекпоинты):
 
 ```python
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
@@ -155,8 +173,8 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 
 | ☐ | Шаг handbook | Что делаешь | Теория |
 |---|--------------|-------------|--------|
-| ☐ | **1. Feature extraction** | заморозить всё (`requires_grad=False`), заменить `fc` на 2 класса, учить **только голову**, записать **accuracy** на val | [§2](#2-два-режима-handbook-422) |
-| ☐ | **2. Fine-tuning** | разморозить **`model.layer4`**, дообучить с **`lr=1e-4`** (handbook), сравнить с шагом 1 | [§2](#2-два-режима-handbook-422) · [§3](#3-таблица-данные--похожесть-handbook-423) |
+| ☐ | **1. Feature extraction** | заморозить всё (`requires_grad=False`), заменить `fc` на 2 класса, учить **только голову**, записать **accuracy** на val · *не дефолт Practical ML* 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) · [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) | [§2](#2-два-режима-handbook-422) |
+| ☐ | **2. Fine-tuning** | разморозить **`model.layer4`** (или всю сеть с param groups), дообучить с **`lr=1e-4`** (handbook), сравнить с шагом 1 · ближе к 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) | [§2](#2-два-режима-handbook-422) · [§3](#3-таблица-данные--похожесть-handbook-423) |
 | ☐ | **3. Аугментации** | `RandomResizedCrop`, `RandomHorizontalFlip`, **`Normalize`** — mean/std **ImageNet** (как у ResNet) | [§3](#3-таблица-данные--похожесть-handbook-423) |
 
 **Официальный эталон кода:** [PyTorch · Transfer Learning tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) (то, на что ссылается handbook).
@@ -180,7 +198,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 | Вопрос «ловушка» | Ответ одной фразой |
 | --- | --- |
 | **Transfer** vs **обучение с нуля** | В проде **BERT/ResNet с нуля** почти не учат — берут **претрейн** + свою голову / частичный fine-tune. |
-| **Feature extraction** vs **fine-tuning** | Первое — **тело заморожено**, учится только **голова**; второе — **размораживаем** слои + **малый lr**, чтобы не сломать признаки. |
+| **Feature extraction** vs **fine-tuning** | Первое — **тело заморожено**, учится только **голова** (handbook §6); второе — **размораживаем** слои + **малый lr** — **дефолт Practical ML** 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210). |
 | **LoRA** vs **full fine-tune** | LoRA — учим **адаптеры**, база заморожена; **дешевле по памяти**, не то же самое, что заменить модель на маленькую → [d.5.44](../d.5.44%20Оптимизация%20нейросетей%20сжатие/d.5.44%20Оптимизация%20нейросетей%20—%20дистилляция%20квантование%20прунинг.md). |
 | **Transfer** vs **metric learning** | Transfer — **доучить** претрейн под **класс/задачу**; metric learning — **геометрия эмбеддингов** для поиска → [d.5.43](../d.5.43%20Обучение%20представлений%20и%20metric%20learning/d.5.43%20Обучение%20представлений%20и%20metric%20learning.md). |
 
@@ -189,7 +207,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 | Режим | На собесе | Когда |
 | --- | --- | --- |
 | **Feature extraction** | `requires_grad=False` на backbone, новый `fc` / classifier | **Мало** данных, задача **похожа** на претрейн |
-| **Fine-tuning** | разморозить `layer4` / верхние блоки; **param groups**: голова ~1e-3, тело ~1e-5 | **Больше** данных или нужен выигрыш в quality |
+| **Fine-tuning** | разморозить `layer4` / **всю** сеть; **param groups**: голова ~1e-3, тело ~1e-5 · 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) | **Больше** данных; **как учит лектор Practical ML** |
 | **Таблица §3** | мало/много × похоже/не похоже — **сколько** размораживать | Любой вопрос «что заморозить» |
 
 ### Частые вопросы — короткие ответы
@@ -203,7 +221,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 
 ### Мини-сценарий «fine-tune под задачу» (30–60 сек)
 
-Взяли **ruBERT / ResNet** с весами → заменили **голову** под свои классы → мало данных: **заморозили** backbone, 5–10 эпох головы → если val слабый: **разморозили** верхние блоки, **lr в 10–100× меньше** на претрейн → **те же** препроцессинг/аугментации, что у претрейна → в NLP для LLM упомянуть **LoRA**, если полный fine-tune дорог.
+Взяли **ruBERT / ResNet** с весами 🎬 [2:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=150) → заменили **голову** 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) → **fine-tuning** всей/части сети, малый lr на претрейн 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) ([урок 8 §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md)) → **те же** препроцессинг/аугментации, что у претрейна → для LLM **LoRA**, если полный fine-tune дорог. Freeze + только голова — знать для handbook, лектор **так не работает**.
 
 ### Чек-лист «готов к вопросам по главе 42»
 
@@ -217,9 +235,9 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 
 ## 8. Шпаргалка
 
-- С нуля на ImageNet — **не делают**; берут веса + свою голову.
-- **Заморозка** = нет градиента в теле.
-- **Fine-tune** = маленький lr на предобученное.
+- С нуля на ImageNet — **не делают**; берут веса + свою голову · 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49).
+- **Заморозка** = нет градиента в теле (учебник / handbook §6).
+- **Fine-tune** = маленький lr на предобученное; Practical ML — **часть или вся** сеть · 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210).
 - **NLP** = Hugging Face + 2e-5 порядок.
 - **LoRA** = дешёвый fine-tune LLM.
 - **Собес:** [§7](#7-перед-собесом-mle--ml-инженер).
