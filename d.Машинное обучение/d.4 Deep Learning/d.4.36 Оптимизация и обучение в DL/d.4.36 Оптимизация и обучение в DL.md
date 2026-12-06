@@ -6,7 +6,7 @@
 
 **Практика:** [practice/](./practice/README.md)
 
-**Practical ML:** [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) (п.10) · §1 init · 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) · §2–§3 optimizers · 🎬 [5:15](https://www.youtube.com/watch?v=fw5MCeJz53o&t=315) · §4 scheduler · 🎬 [11:33](https://www.youtube.com/watch?v=fw5MCeJz53o&t=693) · [урок 5](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%205.%20Валидация/Урок%205.%20Валидация.md) — §4 early stop · [урок 7](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md) — до тренировки
+**Practical ML:** [урок 8 — Процесс тренировки](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) (п.10) · §1 init · 🎬 [4:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=270) (Xavier/He; pretrain — [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49)) · §2–§3 optimizers · 🎬 [5:15](https://www.youtube.com/watch?v=fw5MCeJz53o&t=315) · [6:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=390) (история SGD→Adam) · **AdamW** · 🎬 [8:05](https://www.youtube.com/watch?v=fw5MCeJz53o&t=485) · §2.6 scheduler · 🎬 [11:33](https://www.youtube.com/watch?v=fw5MCeJz53o&t=693) · **cosine + warmup** · 🎬 [13:31](https://www.youtube.com/watch?v=fw5MCeJz53o&t=811) · lr/batch/early stop · 🎬 [14:31](https://www.youtube.com/watch?v=fw5MCeJz53o&t=871) · [16:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=990) · **AMP** → [d.4.36.2](./d.4.36.2%20Пример%20—%20automatic%20mixed%20precision.md) · 🎬 [17:25](https://www.youtube.com/watch?v=fw5MCeJz53o&t=1045) · [урок 5](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%205.%20Валидация/Урок%205.%20Валидация.md) §4 · [урок 7](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%207.%20Моделирование/Урок%207.%20Моделирование.md)
 
 **Пример (BN):** [d.4.36.1](./d.4.36.1%20Пример%20—%20зачем%20BatchNorm.md)
 
@@ -557,6 +557,8 @@ opt = torch.optim.AdamW(model.parameters(), lr=3e-4, weight_decay=1e-2)
 > **Warmup** (*разогрев*) — **не** **decay** (*затухание*): warmup = α **растёт** в начале; decay = α **убывает** потом.
 
 #### Warmup (*разогрев — рост α*) и cosine decay (*затухание — снижение α*) *(handbook §36.4)*
+
+> **🟣 Practical ML (Тимакин):** дефолт лектора — **cosine + warmup** (+ опционально plateau на карте) — 🎬 [13:31](https://www.youtube.com/watch?v=fw5MCeJz53o&t=811) · [урок 8 §4](../../d.6%20Практический%20ML%20и%20финальный%20проект/Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) · Step/cyclic — 🎬 [12:41](https://www.youtube.com/watch?v=fw5MCeJz53o&t=761) · [12:59](https://www.youtube.com/watch?v=fw5MCeJz53o&t=779). **Код Step/plateau:** [🔥 pytorch/12](../../../../pytorch/pytorch%20дубинин/12/12_lr_scheduler.ipynb); cosine/warmup — свой цикл + этот §.
 
 **Постоянный α** на всём обучении — не лучший вариант. Типичная связка сейчас:
 
