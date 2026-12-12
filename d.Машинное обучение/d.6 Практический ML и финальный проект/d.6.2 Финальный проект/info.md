@@ -1,6 +1,7 @@
 # Финальный проект — вводные заметки
 
-Официальный список идей и требования к сдаче — [Final Project Checklist — Notion.md](./Final%20Project%20Checklist%20—%20Notion.md).
+Официальный список идей и требования к сдаче — [Final Project Checklist — Notion.md](./Final%20Project%20Checklist%20—%20Notion.md).  
+**В каком порядке делать шаги** — [Порядок работы.md](./Порядок%20работы.md).
 
 **Соревнования (по очереди):** [1 — Titanic](https://www.kaggle.com/competitions/titanic) (классификация) → [2 — House Prices](https://www.kaggle.com/c/house-prices-advanced-regression-techniques/overview) (регрессия).
 
