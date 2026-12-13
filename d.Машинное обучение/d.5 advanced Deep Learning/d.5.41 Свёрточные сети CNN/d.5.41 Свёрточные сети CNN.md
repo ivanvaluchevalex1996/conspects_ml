@@ -145,7 +145,10 @@ $$
 
 Типовый скелет:
 
-$$\Large \text{вход} \to [\,\text{Conv} \to \text{ReLU} \to \text{Pool}\,] \times N \to \text{Flatten} \to \text{FC} \to \text{голова}$$
+$$
+\Large
+\text{вход} \to [\,\text{Conv} \to \text{ReLU} \to \text{Pool}\,] \times N \to \text{Flatten} \to \text{FC} \to \text{голова}
+$$
 
 **Почему Conv дешевле FC** (главный аргумент на собесе):
 

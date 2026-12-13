@@ -591,7 +591,7 @@ $$
 \Large \hat{y}_{\text{новый}} = w \cdot x + \Delta w \cdot x
 $$
 
-**Шаг 4.** Но $\large{w \cdot x}$ — это старое предсказание ŷ, значит:
+**Шаг 4.** Но w·x — это старое предсказание ŷ, значит:
 
 $$
 \Large \hat{y}_{\text{новый}} = \hat{y} + \Delta w \cdot x
