@@ -1,4 +1,4 @@
-﻿<!-- nav:если-спешишь -->
+<!-- nav:если-спешишь -->
 
 **🟣 Видео (YouTube, [плейлист «Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP)):** [MLE](https://www.youtube.com/watch?v=SIcJxFgHT9c) · [логистическая регрессия](https://www.youtube.com/watch?v=s9GGAjS7MUw) — бинарная · [cross-entropy](https://www.youtube.com/watch?v=_B5_IirhQIo) · [softmax и temperature](https://www.youtube.com/watch?v=Sm04Fub2f6o) — § «Многоклассовая логистическая регрессия»
 
@@ -431,7 +431,7 @@ __Чувствительность к данным__
 
 **Deep-ML [#34](https://www.deep-ml.com/problems/34)** — `to_categorical` в [12_deep_ml_machine_learning.py](../../../../python_base/12_deep_ml_machine_learning.py).
 
-**Номинал vs порядок — когда одна колонка 0, 1, 2…** (label encoding; см. также [d.1.1](../../../d.1%20Введение%20в%20мл/d.1.1%20Базовые%20понятия.md) «Типы признаков», Practical ML урок 4 §7):
+**Номинал vs порядок — когда одна колонка 0, 1, 2…** (label encoding; см. также [d.1.1 §3](../../../d.1%20Введение%20в%20мл/d.1.1%20Введение%20в%20ML.md) «Типы признаков», Practical ML урок 4 §7):
 
 | | Номинал | Порядок (ordinal) |
 |:---|:---|:---|

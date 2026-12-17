@@ -1734,7 +1734,7 @@ Misclassification — **самый простой** вариант, но не е
 
 ## **§9. Классификация: энтропия**
 
-**🟣 Видео:** [What is information?](https://www.youtube.com/watch?v=h94ZeP3wcqQ) · [Information entropy](https://www.youtube.com/watch?v=MrsEyYK2e7U) — плейлист [«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP) · cross-entropy — [d.1.2](../d.1%20Введение%20в%20мл/d.1.2%20Loss%20и%20эмпирический%20риск.md)
+**🟣 Видео:** [What is information?](https://www.youtube.com/watch?v=h94ZeP3wcqQ) · [Information entropy](https://www.youtube.com/watch?v=MrsEyYK2e7U) — плейлист [«Мат. основы ML»](https://www.youtube.com/playlist?list=PLo9PbBKCXZUIT5P5Haoyi02y8gjN1KfEP) · cross-entropy — [d.1.1 §5](../d.1%20Введение%20в%20мл/d.1.1%20Введение%20в%20ML.md)
 
 ### **Что это**
 
