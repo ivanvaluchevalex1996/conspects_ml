@@ -14,4 +14,4 @@ Handbook: [sequences](https://mlhandbook-production.up.railway.app/parts/deep-le
 | ☐ | [#88](https://www.deep-ml.com/problems/88) | трансформер / блок |
 | ☐ | [#94](https://www.deep-ml.com/problems/94) | GPT-style (advanced) |
 
-**Порядок:** handbook-ноутбук → #59 → #62 → остальное по уровню на Deep-ML. Папки с `*.ipynb` добавляй по мере решения (как в [d.4.38](../../../d.4%20Deep%20Learning/d.4.38%20PyTorch/practice/deep_ml/README.md)).
+**Порядок:** handbook-ноутбук → #59 → #62 → остальное по уровню на Deep-ML. Папки с `*.ipynb` добавляй по мере решения (как в [d.4.38](../../../../d.4%20Deep%20Learning/d.4.38%20PyTorch/practice/deep_ml/README.md).

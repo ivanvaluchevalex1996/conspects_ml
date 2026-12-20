@@ -20,7 +20,7 @@ Desktop/
 | Откуда | Куда | Пример |
 |---|---|---|
 | `conspects_ml/d.Машинное обучение/…` | `pytorch/pytorch дубинин/…` | `d.4.35 Backpropagation.md` → `../../../../pytorch/pytorch%20дубинин/11/11_цикл_обучения.ipynb` |
-| `conspects_ml/d.Машинное обучение/…` | `homework_linear_models_and_knn/…` | `d.2.1 Линейные модели.md` → `../../../../homework_linear_models_and_knn/формулы-конспект-код.md` |
+| `conspects_ml/d.Машинное обучение/…` | `homework_linear_models_and_knn/…` | `d.2.15 Линейная регрессия.md` → `../../../../homework_linear_models_and_knn/формулы-конспект-код.md` |
 | `conspects_ml/d.Машинное обучение/d.4 Deep Learning/…` | `python_base/…` | `d.4.34 Функции активации.md` → `../../../../python_base/13_deep_ml_deep_learning.py` |
 | `pytorch/pytorch дубинин/…` | `homework_linear_models_and_knn/…` | `08_активации_потери_оптимизатор.ipynb` → `../../../homework_linear_models_and_knn/формулы-конспект-код.md` |
 | `pytorch/0_как_учить_pytorch.md` | `homework_linear_models_and_knn/…` | `../homework_linear_models_and_knn/формулы-конспект-код.md` |

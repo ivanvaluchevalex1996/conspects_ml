@@ -2,7 +2,7 @@
 
 **🔵 ML Handbook (ментор):** [training-tricks.html · гл. 45](https://mlhandbook-production.up.railway.app/parts/deep-learning/training-tricks.html) · [README.md](./README.md) · [карта d.5](../d.5%20advanced%20Deep%20Learning.md)
 
-**Метки:** 🔵 ментор (`*(handbook 45.x)`*) · 🔥 Дубинин — BN [16](https://www.youtube.com/watch?v=CSRu8byqxNs), scheduler [12](https://www.youtube.com/watch?v=oWevpnv3RI0) (см. [🔥 0_как_учить_pytorch](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md)).
+**Метки:** 🔵 ментор (`*(handbook 45.x)`*) · 🔥 Дубинин — BN [16](https://www.youtube.com/watch?v=CSRu8byqxNs), scheduler [12](https://www.youtube.com/watch?v=oWevpnv3RI0) (см. [🔥 0_как_учить_pytorch](../../../../pytorch/pytorch%20дубинин/0_как_учить_pytorch.md).
 
 #### 🔵 **▸ Handbook (ментор)** · карта гл. 45
 
@@ -181,7 +181,7 @@ $$
 torch.nn.utils.clip_grad_value_(model.parameters(), clip_value=1.0)
 ```
 
-**AMP:** если есть `GradScaler` — сначала `scaler.unscale_(optimizer)`, **потом** clip, потом `scaler.step()` ([d.4.36.2](../../d.4%20Deep%20Learning/d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36.2%20Пример%20—%20automatic%20mixed%20precision.md)). Иначе клипаешь градиенты, умноженные на scale, и `max_norm` не про то.
+**AMP:** если есть `GradScaler` — сначала `scaler.unscale_(optimizer)`, **потом** clip, потом `scaler.step()` ([d.4.36.2](../../d.4%20Deep%20Learning/d.4.36%20Оптимизация%20и%20обучение%20в%20DL/d.4.36.2%20Пример%20—%20automatic%20mixed%20precision.md). Иначе клипаешь градиенты, умноженные на scale, и `max_norm` не про то.
 
 **Когда включать:** длинные последовательности, обучение RNN/Transformer с нуля, скачки loss / NaN. Маленький MLP — чаще виноват **lr**, clip не обязателен. Clip **не заменяет** нормальный learning rate.
 

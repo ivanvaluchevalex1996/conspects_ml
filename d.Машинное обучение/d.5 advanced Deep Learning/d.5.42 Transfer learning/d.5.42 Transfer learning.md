@@ -98,7 +98,7 @@ CNN-база: [d.5.41](../d.5.41%20Свёрточные%20сети%20CNN/d.5.41%
 
 ## 2. Два режима *(handbook 42.2)* · 🎬 Practical ML [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) · [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210)
 
-> **Practical ML · урок 8** ([конспект §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/d.6.1%20Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md)): 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) — pretrain на карте training; 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) — **учебник** (freeze + голова) vs **fine-tuning** (разморозить **часть или всю** сеть). Лектор **не пользуется feature extraction** в своих задачах. **Feature extraction** ниже — термин handbook и шаг §6 на hymenoptera; на собесе режимы **знать**, в пайплайне Practical ML ориентир — **fine-tune**.
+> **Practical ML · урок 8** ([конспект §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/d.6.1%20Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md): 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) — pretrain на карте training; 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) — **учебник** (freeze + голова) vs **fine-tuning** (разморозить **часть или всю** сеть). Лектор **не пользуется feature extraction** в своих задачах. **Feature extraction** ниже — термин handbook и шаг §6 на hymenoptera; на собесе режимы **знать**, в пайплайне Practical ML ориентир — **fine-tune**.
 
 | Режим | Что делаем | Когда |
 | --- | --- | --- |
@@ -160,7 +160,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 
 1. Предобученный **текстовый** энкодер → эмбеддинг названия/описания.
 2. Предобученная **vision** сеть → эмбеддинг фото.
-3. ID пользователя/товара → `nn.Embedding` ([d.5.43](../d.5.43%20Обучение%20представлений%20и%20metric%20learning/d.5.43%20Обучение%20представлений%20и%20metric%20learning.md)).
+3. ID пользователя/товара → `nn.Embedding` ([d.5.43](../d.5.43%20Обучение%20представлений%20и%20metric%20learning/d.5.43%20Обучение%20представлений%20и%20metric%20learning.md).
 4. Обучение **поверх** (dot product, битовая кросс-энтропия) — transfer на каждой башне.
 
 ---
@@ -221,7 +221,7 @@ model = AutoModelForSequenceClassification.from_pretrained("bert-base-uncased", 
 
 ### Мини-сценарий «fine-tune под задачу» (30–60 сек)
 
-Взяли **ruBERT / ResNet** с весами 🎬 [2:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=150) → заменили **голову** 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) → **fine-tuning** всей/части сети, малый lr на претрейн 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) ([урок 8 §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/d.6.1%20Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md)) → **те же** препроцессинг/аугментации, что у претрейна → для LLM **LoRA**, если полный fine-tune дорог. Freeze + только голова — знать для handbook, лектор **так не работает**.
+Взяли **ruBERT / ResNet** с весами 🎬 [2:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=150) → заменили **голову** 🎬 [0:49](https://www.youtube.com/watch?v=fw5MCeJz53o&t=49) → **fine-tuning** всей/части сети, малый lr на претрейн 🎬 [3:30](https://www.youtube.com/watch?v=fw5MCeJz53o&t=210) ([урок 8 §1](../../d.6%20Практический%20ML%20и%20финальный%20проект/d.6.1%20Практический%20ML/Урок%208.%20Процесс%20тренировки/Урок%208.%20Процесс%20тренировки.md) → **те же** препроцессинг/аугментации, что у претрейна → для LLM **LoRA**, если полный fine-tune дорог. Freeze + только голова — знать для handbook, лектор **так не работает**.
 
 ### Чек-лист «готов к вопросам по главе 42»
 
